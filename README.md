@@ -41,7 +41,7 @@ Each board has its own placeable block. The block's interaction reads the board 
 
 ## Author your own
 
-- **A contract** is a file under `Bounties/MMOSkillTree/` naming one of the ten skeletons as its `Parent`, its board memberships as `Boards`, and its steps and pay. Give it a `quest.<id>.title` and `quest.<id>.flavor` in `mmoskilltree.lang`, and reward both a `Currency` and an experience payout (an `Mmo_Lamp` on a kill contract, an `Mmo_Xp` otherwise). A boss contract (`Bounty_Encounter`) names an encounter script id, or no target at all for any boss, and pays everyone the fight credited.
+- **A contract** is a file under `Bounties/MMOSkillTree/` naming one of the ten skeletons as its `Parent`, its board memberships as `Boards`, and its steps and pay. Give it a `quest.<id>.title` and `quest.<id>.flavor` in `mmoskilltree.lang`, and reward both a `Currency` and an experience payout (a Practice Lamp, `Track_Lamp`, on a kill contract, a `Track` reward otherwise, both priced in minutes of play). A boss contract (`Bounty_Encounter`) names an encounter script id, or no target at all for any boss, and pays everyone the fight credited.
 - **A board** is a schedule file under `Boards/MMOSkillTree/`; its file name is the board id contracts name.
 - **An offer** is a file under `ShopEntries/MMOSkillTree/` (static by default; add a `Pool` group to rotate it). **A shelf** is a schedule file under `ShopPools/MMOSkillTree/` with the same cadence, selection and reroll shape a board uses. **A family of near-identical offers** is one file under `ShopEntryGenerators/MMOSkillTree/`.
 - **A broker NPC** is a native Hytale role under `Server/NPC/Roles/Passive/`, and it decides only the look, the nameplate and the press-F prompt. Which screen opens comes from the **placement** that stands the character up, so this pack ships the six roles and no placements: none of them appears until you author one at `Server/ZiggfreedCommon/NpcPlacements/<YourId>.json` naming a role plus `"Interact": {"Open": {"Type": "Mmo_Board", "Board": "Daily"}}` (or `"Mmo_Shop"` with a `Shop`). Each role file's `$Comment` carries the full recipe with its own id filled in. Manage what is standing with `/mmonpc list|enable|disable`.
@@ -73,11 +73,12 @@ One file in `Bounties/MMOSkillTree/`:
   "Boards": [ { "Board": "Daily", "Difficulty": "Normal", "Weight": 2 } ],
   "Objectives": { "main": { "Target": "Zombie", "Amount": 12 } },
   "Rewards": { "Claim": [ { "Kind": "Currency", "Params": { "Currency": "bounty_token", "Amount": 150 } },
-                          { "Kind": "Mmo_Lamp", "Params": { "Amount": 1200, "Picks": 1, "Skills": "COMBAT" } } ] } }
+                          { "Kind": "Track_Lamp", "Params": { "Price": "Board", "MaxLevel": 60, "Category": "Combat,Magic" } } ] } }
 ```
 
 - **`Parent`** names one of the ten skeletons below. A skeleton supplies the step kind, the match mode and the shape of the pay. `Objectives` merges per step name, so naming `main` retunes that one step and keeps the rest.
-- **`Rewards.Claim`** is one leaf, so writing it replaces the skeleton's list instead of adding to it. Give a contract a `Currency` reward and an experience reward, except on the Bihourly board and the `Training` band (see the pay note below). A kill contract pays its combat experience as an `Mmo_Lamp` with `Picks` 1 and `Skills` `COMBAT`, so the player rubs the lamp and puts the XP into the combat skill they fight with. Every other experience reward, a kill contract's Defense or Acrobatics pay included, is an `Mmo_Xp` in one named skill.
+- **`Rewards.Claim`** is one leaf, so writing it replaces the skeleton's list instead of adding to it. Give a contract a `Currency` reward and an experience reward, except on the Bihourly board and the `Training` band (see the pay note below). A kill contract pays its combat experience as a Practice Lamp (`Track_Lamp`) with `Category` `Combat,Magic`, so the player uses the lamp and puts the experience into the combat skill or school they fight with. Every other experience reward, a kill contract's Defense or Acrobatics pay included, is a `Track` reward in one named skill (`Track`).
+- **Experience is priced in minutes of play**, never a flat amount: `Price` names a row of CommonLib's XP price table, and the minutes are worked out at the player's own level when the contract is earned. The board decides the row (`Board_Quick` for the Bihourly board, `Board` for the Daily board, `Board_Weekly` for the Weekly board), and the band decides `MaxLevel`, the highest level the pay is priced at, so an easy job stops paying more past it: Training 20, Easy 35, Normal and Seasonal 60, and no cap on Hard. Retune the minutes for every contract at once on the XP Prices screen of `/zigadmin`, or write `Minutes` on one reward to set it apart.
 - **Step wording is generated.** The game builds a localized "Defeat 12 Zombie" from the step itself in every language. Author `TextKey` on a step only when the generated line would read badly.
 - **`Weight`** biases the draw against other contracts competing for the same slot. Unwritten means 1, and 2 is twice as likely.
 - **Item payouts are safe here**, because a contract always waits at the board until the player presses Claim, so they can clear inventory space first. `Bounty_Cache_Copper` is the worked example. A `Command` reward must use the named form `/give {player} <item> --quantity=N`; Hytale's give command ignores a positional quantity.
@@ -111,7 +112,7 @@ A gather-and-deliver contract retunes both steps by name. Keep the delivered cou
   "Objectives": { "gather": { "Target": "Ore_Iron", "Amount": 25 },
                   "deliver": { "Target": "Ore_Iron", "Amount": 10 } },
   "Rewards": { "Claim": [ { "Kind": "Currency", "Params": { "Currency": "bounty_token", "Amount": 170 } },
-                          { "Kind": "Mmo_Xp", "Params": { "Skill": "MINING", "Amount": 1400 } } ] } }
+                          { "Kind": "Track", "Params": { "Track": "Mining", "Price": "Board", "MaxLevel": 60 } } ] } }
 ```
 
 For an ore, the mined block and the returned item share an id. Check any `Target` against the item ids in the game's own assets. A mining contract whose block has no clean single item to hand in (stone, wood) stays on `Bounty_Gather`.
@@ -247,8 +248,8 @@ An **offer** (`ShopEntries/MMOSkillTree/<Id>.json`) is one thing on sale:
 - **`Pool`** puts an offer on a rotating shelf: `{"Id": "Featured", "Tier": "<x>", "Weight": 2}`. Leave it out and the offer is static and always listed. An offer with no `Tier` fits an unslotted draw but no filtered slot, so an offer on a fully slotted shelf needs one.
 - **`Limits`** is `{"Daily": N, "Total": N}`, two independent caps; leave one out for no such cap. Counts are kept per player on the server under the offer's id, so renaming an offer starts its counts over.
 - **`Cost`** can name items as well as wallets. `Life_Essence` is item-backed, so a price in it means the player must be carrying that many.
-- **`Rewards`** use the shared kinds: `Item`, `Command`, `Currency`, `Mmo_Xp`, `Mmo_Lamp` and `Mmo_Boost_Token`. Item payouts are checked against inventory space before anything is charged, so they cannot be lost.
-- **Icons come free where the payout implies one.** With no `Icon`, an offer takes its art from its first reward: a `Currency` reward shows the wallet's icon, a `Command` `/give` shows the given item, and an `Mmo_Xp` reward for a concrete skill shows that skill's icon. An `Icon` you write always wins, and it inherits: `Xp_Packet` sets the purple crystal, so every generated packet wears it. Drop the `Icon` from the base if you would rather each packet show its own skill.
+- **`Rewards`** use the shared kinds: `Item`, `Command`, `Currency`, `Track`, `Track_Lamp` and `Mmo_Boost_Token`. Experience is always a `Track` reward or a Practice Lamp (`Track_Lamp`) priced in minutes of play by a row of the XP price table (the packets below use `Shop_Small`, `Shop` and `Shop_Large`), never a flat amount. Item payouts are checked against inventory space before anything is charged, so they cannot be lost.
+- **Icons come free where the payout implies one.** With no `Icon`, an offer takes its art from its first reward: a `Currency` reward shows the wallet's icon and a `Command` `/give` shows the given item. An `Icon` you write always wins, and it inherits: `Xp_Packet` sets the purple crystal, so every generated packet wears it.
 - **Validate** with `/mmoshop validate`. It reports a missing or disabled cost currency, a non-positive cost, an unknown reward kind, an empty rewards list, an offer that names no storefront, an unknown `Pool.Id`, and, for shelves, empty pools, unfillable slots and oversubscribed pools.
 
 **Keep numbers out of lang values.** Never put an amount, a duration, a multiplier, a quantity or a currency's name into a `.lang` value. A balance change should never need a translation edit. The page shows localized reward and cost lines with their own numbers, so a title or blurb only describes flavor: "Mining Rush", not "Mining Rush (3x, 20m)"; "a featured batch of bottled life", not "64 Life Essence". Only `currency.<id>.name` may carry a currency's name, and an item-backed wallet needs none because its name comes from the backing item.
@@ -263,17 +264,19 @@ An **offer** (`ShopEntries/MMOSkillTree/<Id>.json`) is one thing on sale:
   "ForEach": [
     { "Token": "skill", "Source": "mmoskilltree:skills" },
     { "Token": "tier", "Values": [
-      { "tier": "lesser",  "tokens": 75,  "essence": 45,  "xp": "1500",  "minLevel": 1,  "order": 40, "daily": 3 },
-      { "tier": "greater", "tokens": 165, "essence": 100, "xp": "7500",  "minLevel": 30, "order": 42, "daily": 3 },
-      { "tier": "master",  "tokens": 330, "essence": 150, "xp": "40000", "minLevel": 60, "order": 44, "daily": 2 } ] } ],
+      { "tier": "lesser",  "tokens": 75,  "essence": 45,  "price": "Shop_Small", "maxLevel": 30, "minLevel": 1,  "order": 40, "daily": 3 },
+      { "tier": "greater", "tokens": 165, "essence": 100, "price": "Shop",       "maxLevel": 60, "minLevel": 30, "order": 42, "daily": 3 },
+      { "tier": "master",  "tokens": 330, "essence": 150, "price": "Shop_Large", "maxLevel": 0,  "minLevel": 60, "order": 44, "daily": 2 } ] } ],
   "Child": {
     "Text": { "TitleKey": "shop.xp_packet.{tier}.title", "TextArgs": { "Title": [ "{skill}" ] } },
     "Cost": { "Currencies": { "bounty_token": "{tokens}", "life_essence": "{essence}" } },
     "Limits": { "Daily": "{daily}" },
     "Pool": { "Id": "XpExchange", "Tier": "{tier}" },
     "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "Level_{skill}", "Min": "{minLevel}" } ] },
-    "Rewards": [ { "Kind": "Mmo_Xp", "Params": { "Skill": "{skill}", "Amount": "{xp}" } } ] } }
+    "Rewards": [ { "Kind": "Track", "Params": { "Track": "{skill}", "Price": "{price}", "MaxLevel": "{maxLevel}" } } ] } }
 ```
+
+A packet pays minutes of play in its skill at the buyer's own level when bought: `price` names the row and `maxLevel` the highest level a size is priced at (0 for none), so a lesser packet stops paying more past 30 and a master one never does.
 
 (The shipped file also sets `Listing` on the child; it is trimmed here for length.)
 

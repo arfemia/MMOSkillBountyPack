@@ -36,10 +36,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "WOODCUTTING",
-          "Amount": 800
+          "Track": "Woodcutting",
+          "Price": "Board",
+          "MaxLevel": 35
         }
       }
     ]

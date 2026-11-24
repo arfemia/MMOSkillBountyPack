@@ -29,10 +29,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "HARVESTING",
-          "Amount": 900
+          "Track": "Harvesting",
+          "Price": "Board",
+          "MaxLevel": 20
         }
       }
     ]

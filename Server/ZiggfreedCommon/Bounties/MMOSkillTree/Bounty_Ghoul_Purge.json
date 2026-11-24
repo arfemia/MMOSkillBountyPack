@@ -29,11 +29,10 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 2500,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "Category": "Combat,Magic"
         }
       }
     ]

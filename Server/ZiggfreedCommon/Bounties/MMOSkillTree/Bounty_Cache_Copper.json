@@ -37,10 +37,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "MINING",
-          "Amount": 1400
+          "Track": "Mining",
+          "Price": "Board",
+          "MaxLevel": 60
         }
       },
       {

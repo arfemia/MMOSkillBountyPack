@@ -37,10 +37,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "EXCAVATION",
-          "Amount": 2000
+          "Track": "Excavation",
+          "Price": "Board"
         }
       }
     ]

@@ -36,10 +36,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "MINING",
-          "Amount": 2500
+          "Track": "Mining",
+          "Price": "Board"
         }
       }
     ]

@@ -28,11 +28,11 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 600,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "MaxLevel": 35,
+          "Category": "Combat,Magic"
         }
       }
     ]

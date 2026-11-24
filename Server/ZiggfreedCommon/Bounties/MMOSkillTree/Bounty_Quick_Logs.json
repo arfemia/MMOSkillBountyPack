@@ -20,10 +20,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "WOODCUTTING",
-          "Amount": 400
+          "Track": "Woodcutting",
+          "Price": "Board_Quick",
+          "MaxLevel": 35
         }
       }
     ]

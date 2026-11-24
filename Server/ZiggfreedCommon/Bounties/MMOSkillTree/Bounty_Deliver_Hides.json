@@ -27,10 +27,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "UNARMED",
-          "Amount": 1200
+          "Track": "Unarmed",
+          "Price": "Board",
+          "MaxLevel": 60
         }
       }
     ]

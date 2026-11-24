@@ -1,5 +1,5 @@
 {
-  "$Comment": "Writes the whole experience-packet family: one packet per skill at each of three sizes, from one file. The skill axis reads a list the skill mod enumerates, so a skill added later gets its packets with no edit here. The size axis binds five tokens on ONE row, which is what keeps 'the greater packet costs 165 and wants level 30' stated once instead of reconstructed from five parallel lists. A token used as an object KEY is substituted too, which is how each packet's requirement names its own level channel.",
+  "$Comment": "Writes the whole experience-packet family: one packet per skill at each of three sizes, from one file. The skill axis reads a list the skill mod enumerates, so a skill added later gets its packets with no edit here. The size axis binds its tokens on ONE row, which is what keeps 'the greater packet costs 165 and wants level 30' stated once instead of reconstructed from parallel lists. A token used as an object KEY is substituted too, which is how each packet's requirement names its own level channel. A packet pays minutes of play in its skill, priced by a row of the XP price table at the buyer's own level when bought: price names the row (Shop_Small, Shop, Shop_Large: 10, 30 and 90 minutes) and maxLevel the highest level a size is priced at, so a lesser packet stops paying more past 30, a greater one past 60, and a master one never (0). Retune the minutes on the XP Prices screen of /zigadmin.",
   "Base": "Xp_Packet",
   "IdPattern": "shop_xp_{tier}_{skill}",
   "ForEach": [
@@ -14,7 +14,8 @@
           "tier": "lesser",
           "tokens": 75,
           "essence": 45,
-          "xp": "1500",
+          "price": "Shop_Small",
+          "maxLevel": 30,
           "minLevel": 1,
           "order": 40,
           "daily": 3
@@ -23,7 +24,8 @@
           "tier": "greater",
           "tokens": 165,
           "essence": 100,
-          "xp": "7500",
+          "price": "Shop",
+          "maxLevel": 60,
           "minLevel": 30,
           "order": 42,
           "daily": 3
@@ -32,7 +34,8 @@
           "tier": "master",
           "tokens": 330,
           "essence": 150,
-          "xp": "40000",
+          "price": "Shop_Large",
+          "maxLevel": 0,
           "minLevel": 60,
           "order": 44,
           "daily": 2
@@ -83,10 +86,11 @@
     },
     "Rewards": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "{skill}",
-          "Amount": "{xp}"
+          "Track": "{skill}",
+          "Price": "{price}",
+          "MaxLevel": "{maxLevel}"
         }
       }
     ]

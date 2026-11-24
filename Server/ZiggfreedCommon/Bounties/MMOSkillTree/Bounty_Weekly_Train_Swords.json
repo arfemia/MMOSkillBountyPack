@@ -37,10 +37,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "SWORDS",
-          "Amount": 6000
+          "Track": "Swords",
+          "Price": "Board_Weekly"
         }
       }
     ]
