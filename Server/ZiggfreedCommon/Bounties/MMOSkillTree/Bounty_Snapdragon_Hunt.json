@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_snapdragon_hunt.title",
-    "FlavorKey": "quest.bounty_snapdragon_hunt.flavor"
+    "FlavorKey": "quest.bounty_snapdragon_hunt.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Snapdragon" ] }
   },
   "Boards": [
     {

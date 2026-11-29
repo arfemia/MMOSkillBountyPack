@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_trillodon.title",
-    "FlavorKey": "quest.bounty_weekly_trillodon.flavor"
+    "FlavorKey": "quest.bounty_weekly_trillodon.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Trillodon" ] }
   },
   "Boards": [
     {

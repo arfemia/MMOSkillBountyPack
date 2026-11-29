@@ -7,7 +7,7 @@
 
 # --- Daily: kill ---
 quest.bounty_swat_bats.title = Swat the Bats
-quest.bounty_swat_bats.flavor = The bats in the caves have the miners jumping at every shadow. Clear them out.
+quest.bounty_swat_bats.flavor_where =The bats in {0} have the miners jumping at every shadow. Clear them out.
 quest.bounty_clear_spiders.title = Clear the Webs
 quest.bounty_clear_spiders.flavor = Spiders have spun the old paths shut. Cut a way through before someone walks into one face-first.
 quest.bounty_slay_zombies.title = Zombie Cull
@@ -27,7 +27,7 @@ quest.bounty_bear_hunt.flavor = Great bears have claimed the north trail. This o
 quest.bounty_smash_ogres.title = Glutton Smash
 quest.bounty_smash_ogres.flavor = The carpenters have rebuilt the palisade twice this week. Bring down the Goblin Gluttons doing the knocking.
 quest.bounty_snapdragon_hunt.title = Snapdragon Hunt
-quest.bounty_snapdragon_hunt.flavor = Snapdragons have the jungle trails to themselves, and the hunters won't go near them. Bring a few down, and mind the bite.
+quest.bounty_snapdragon_hunt.flavor_where = Snapdragons have {0} to themselves, and the hunters won't go near them. Bring a few down, and mind the bite.
 quest.bounty_burnt_skeletons.title = Ash and Bone
 quest.bounty_burnt_skeletons.flavor = Charred skeletons wander out of the scorched ruins, still smoldering. Put the burnt dead back to rest.
 quest.bounty_boar_hunt.title = Boar Hunt
@@ -216,7 +216,7 @@ quest.bounty_weekly_feran_pack.flavor = Feran Sharptooths have taken the ridge a
 quest.bounty_weekly_yeti.title = Yeti of the Peaks
 quest.bounty_weekly_yeti.flavor = Yetis have come down from the white peaks and the passes are no longer safe. Drive them back into the snow.
 quest.bounty_weekly_trillodon.title = The Trillodon
-quest.bounty_weekly_trillodon.flavor = Trillodons are trampling the jungle between the river and the ridge. Bring the brutes down.
+quest.bounty_weekly_trillodon.flavor_where = Trillodons are trampling {0}. Bring the brutes down.
 quest.bounty_weekly_spirits.title = Restless Spirits
 quest.bounty_weekly_spirits.flavor = Spirits have gathered at the elemental circles again, and they don't like visitors. Clear them out.
 quest.bounty_weekly_voidspawn.title = Voidspawn Incursion
