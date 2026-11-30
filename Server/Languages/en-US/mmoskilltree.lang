@@ -7,7 +7,7 @@
 
 # --- Daily: kill ---
 quest.bounty_swat_bats.title = Swat the Bats
-quest.bounty_swat_bats.flavor_where =The bats in {0} have the miners jumping at every shadow. Clear them out.
+quest.bounty_swat_bats.flavor_where = The bats in {0} have the miners jumping at every shadow. Clear them out.
 quest.bounty_clear_spiders.title = Clear the Webs
 quest.bounty_clear_spiders.flavor = Spiders have spun the old paths shut. Cut a way through before someone walks into one face-first.
 quest.bounty_slay_zombies.title = Zombie Cull
@@ -19,7 +19,7 @@ quest.bounty_hunt_wolves.flavor = Wolves have been at the sheep again. Hunt the 
 quest.bounty_goblin_cleanup.title = Goblin Cleanup
 quest.bounty_goblin_cleanup.flavor = Goblins are raiding the supply carts again. Clear out the warren and they will think twice.
 quest.bounty_cull_scaraks.title = Scarak Cull
-quest.bounty_cull_scaraks.flavor = Scaraks are boiling up from the dunes. Cull them while they are still scattered.
+quest.bounty_cull_scaraks.flavor_where = Scaraks are boiling up in {0}. Cull them while they are still scattered.
 quest.bounty_hunt_trork.title = Trork Hunt
 quest.bounty_hunt_trork.flavor = Trorks keep coming down from their hill camps to raid the road. Go up and meet them.
 quest.bounty_bear_hunt.title = Bear Hunt
@@ -89,13 +89,13 @@ quest.bounty_weekly_train_swords.flavor = A week of sword drills, every day of i
 quest.bounty_weekly_train_defense.title = Hold the Line
 quest.bounty_weekly_train_defense.flavor = Spend the week taking hits and staying on your feet. Bring bandages.
 quest.bounty_weekly_sharks.title = Bloodied Waters
-quest.bounty_weekly_sharks.flavor = The fishermen want the hammerheads off the warm reefs. Nothing worth catching stays where they swim.
+quest.bounty_weekly_sharks.flavor_where = The fishermen want the hammerheads out of {0}. Nothing worth catching stays where they swim.
 quest.bounty_weekly_leviathan.title = Whale Hunt
 quest.bounty_weekly_leviathan.flavor = Somebody up the coast wants whale, and nobody else will row out that far. Find the humpbacks in open water.
 quest.bounty_weekly_sand_skeletons.title = Bones of the Dunes
-quest.bounty_weekly_sand_skeletons.flavor = Sandswept skeletons claw up wherever the desert swallows the dead. Spend the week clearing the buried host from the dunes.
+quest.bounty_weekly_sand_skeletons.flavor_where = Sandswept skeletons claw up out of the sand in {0}. Spend the week clearing the buried host.
 quest.bounty_weekly_frost_skeletons.title = The Frozen Host
-quest.bounty_weekly_frost_skeletons.flavor = Frozen skeletons are marching down from the glaciers. Break them up before they reach the valleys.
+quest.bounty_weekly_frost_skeletons.flavor_where = Frozen skeletons are marching out of {0}. Break them up before they reach the valleys.
 
 # --- Shop storefront names + descriptions (shop.<id>.title / .desc, resolved by convention) ---
 shop.general.title = Token Shop
@@ -188,9 +188,9 @@ achievement.snapdragon_bounty_t2.title = Snapdragon Bane
 
 # --- Daily: new kill ---
 quest.bounty_scorpion_sweep.title = Scorpion Sweep
-quest.bounty_scorpion_sweep.flavor = Scorpions have nested under the dunes and the caravans want them gone. Stamp out the swarm.
+quest.bounty_scorpion_sweep.flavor_where = Scorpions have nested in {0}. The caravans want them gone, so stamp out the swarm.
 quest.bounty_cull_cactee.title = Walking Cactee
-quest.bounty_cull_cactee.flavor = The cactee have pulled up their roots and started wandering the flats. Cut them down before they reach the road.
+quest.bounty_cull_cactee.flavor_where = The cactee have pulled up their roots and started wandering {0}. Cut them down before they reach the road.
 quest.bounty_toad_rumble.title = Toad Rumble
 quest.bounty_toad_rumble.flavor = Rhino toads are shoving everything off the waterhole. Knock the big ones flat.
 quest.bounty_hunt_crocodile.title = Crocodile Hunt
@@ -233,7 +233,7 @@ quest.bounty_weekly_goblin_duke.flavor = A Voidtaken Grizzly is loose in the Gut
 quest.bounty_weekly_shadow_knight.title = Fallen Knights
 quest.bounty_weekly_shadow_knight.flavor = Skeleton knights still walk the ruins in their old armor, shields up. Take friends, and something heavy.
 quest.bounty_weekly_broodmother.title = The Broodmother
-quest.bounty_weekly_broodmother.flavor = Every Scarak in the dunes hatches from one swollen queen. Find her in the deep nest and kill her.
+quest.bounty_weekly_broodmother.flavor_where = Every Scarak in {0} hatches from one swollen queen. Find her in the deep nest and kill her.
 quest.bounty_weekly_gluttons.title = Glutton Cull
 quest.bounty_weekly_gluttons.flavor = The Goblin Gluttons have eaten through the camp's winter stores. Thin them out before they come back for seconds.
 

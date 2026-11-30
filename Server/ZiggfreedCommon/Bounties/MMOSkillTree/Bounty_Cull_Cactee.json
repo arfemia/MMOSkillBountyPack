@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_cull_cactee.title",
-    "FlavorKey": "quest.bounty_cull_cactee.flavor"
+    "FlavorKey": "quest.bounty_cull_cactee.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Cactee*" ] }
   },
   "Boards": [
     {

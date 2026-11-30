@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_sharks.title",
-    "FlavorKey": "quest.bounty_weekly_sharks.flavor"
+    "FlavorKey": "quest.bounty_weekly_sharks.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Shark*" ] }
   },
   "Boards": [
     {
