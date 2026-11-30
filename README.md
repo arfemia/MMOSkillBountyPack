@@ -69,7 +69,8 @@ One file in `Bounties/MMOSkillTree/`:
 ```json
 { "Parent": "Bounty_Kill",
   "Text": { "TitleKey": "quest.bounty_slay_zombies.title",
-            "FlavorKey": "quest.bounty_slay_zombies.flavor" },
+            "FlavorKey": "quest.bounty_slay_zombies.flavor_where",
+            "TextArgs": { "Flavor": [ "@found:Zombie*" ] } },
   "Boards": [ { "Board": "Daily", "Difficulty": "Normal", "Weight": 2 } ],
   "Objectives": { "main": { "Target": "Zombie", "Amount": 12 } },
   "Rewards": { "Claim": [ { "Kind": "Currency", "Params": { "Currency": "bounty_token", "Amount": 150 } },
@@ -162,7 +163,8 @@ A seasonal contract is posted only while a calendar event runs. Put the event's 
 
 ```json
 { "Parent": "Bounty_Kill",
-  "Text": { "TitleKey": "quest.bounty_haunt_ghouls.title", "FlavorKey": "quest.bounty_haunt_ghouls.flavor" },
+  "Text": { "TitleKey": "quest.bounty_haunt_ghouls.title", "FlavorKey": "quest.bounty_haunt_ghouls.flavor_where",
+            "TextArgs": { "Flavor": [ "@found:Hallows_Eve_Hollow_Ghoul" ] } },
   "Boards": [ { "Board": "Daily", "Difficulty": "Seasonal", "Weight": 1 } ],
   "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:feature", "Param": "Hallows_Eve_Live", "Min": 1 } ] },
   "Objectives": { "main": { "Target": "Hallows_Eve_Hollow_Ghoul", "Amount": 6 } },

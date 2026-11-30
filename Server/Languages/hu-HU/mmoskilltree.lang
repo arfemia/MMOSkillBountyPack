@@ -7,31 +7,22 @@
 
 # --- Napi: ölés ---
 quest.bounty_swat_bats.title = Csapd Agyon a Denevéreket
-quest.bounty_swat_bats.flavor = A barlangi denevérek miatt a bányászok minden árnyéktól összerezzennek. Takarítsd ki őket.
 quest.bounty_clear_spiders.title = Tisztítsd Meg a Hálókat
 quest.bounty_clear_spiders.flavor = A pókok beszőtték a régi ösvényeket. Vágj utat, mielőtt valaki arccal belerohan egybe.
 quest.bounty_slay_zombies.title = Zombiritkítás
-quest.bounty_slay_zombies.flavor = A nyughatatlan holtak túl közel kóborolnak az úthoz. Tedd vissza őket a sírba.
 quest.bounty_cull_skeletons.title = Csörgesd Meg a Csontokat
-quest.bounty_cull_skeletons.flavor = A csontvázak minden alkonyatkor felkapaszkodnak a sírhalmokból. Küldd vissza őket darabokban.
 quest.bounty_hunt_wolves.title = Farkasvadászat
 quest.bounty_hunt_wolves.flavor = A farkasok megint rájártak a birkákra. Vadászd le a falkát.
 quest.bounty_goblin_cleanup.title = Goblintakarítás
-quest.bounty_goblin_cleanup.flavor = A goblinok megint az ellátmányos szekereket fosztogatják. Takarítsd ki az odújukat, és kétszer is meggondolják.
 quest.bounty_cull_scaraks.title = Scarak Ritkítás
-quest.bounty_cull_scaraks.flavor = A scarakok özönlenek a dűnékből. Ritkítsd őket, amíg még szét vannak szóródva.
 quest.bounty_hunt_trork.title = Trork Vadászat
 quest.bounty_hunt_trork.flavor = A trorkok folyton lejönnek a dombi táboraikból, hogy fosztogassák az utat. Menj fel eléjük.
 quest.bounty_bear_hunt.title = Medvevadászat
-quest.bounty_bear_hunt.flavor = A nagy medvék elfoglalták az északi ösvényt. Ez csak biztos kéznek való.
 quest.bounty_smash_ogres.title = Falánk-zúzás
 quest.bounty_smash_ogres.flavor = Az ácsok a héten már kétszer építették újra a cölöpkerítést. Terítsd le a goblin falánkokat, akik folyton ledöntik.
 quest.bounty_snapdragon_hunt.title = Snapdragon-vadászat
-quest.bounty_snapdragon_hunt.flavor = A dzsungelösvények a snapdragonokéi, a vadászok a közelükbe sem mennek. Teríts le néhányat, és vigyázz a harapásukra.
 quest.bounty_burnt_skeletons.title = Hamu és Csont
-quest.bounty_burnt_skeletons.flavor = Szénné égett csontvázak kóborolnak ki a romokból, még mindig füstölögnek. Tedd végleg nyugodtá a szénült holtakat.
 quest.bounty_boar_hunt.title = Vadkanvadászat
-quest.bounty_boar_hunt.flavor = A vad vadkanok taposnak a szántóföldeken, és leszúrnak mindenkit, aki túl közel kerül. Ritkítsd meg a nyájat a betakarítás előtt.
 
 # --- Napi: gyűjtés ---
 quest.bounty_mine_stone.title = Kőfejtő Munka
@@ -71,31 +62,24 @@ quest.bounty_weekly_slay_zombies.flavor = Egy egész hét a nyughatatlan holtakk
 quest.bounty_weekly_hunt_trork.title = Trork Hadicsapat
 quest.bounty_weekly_hunt_trork.flavor = Egy teljes hadicsapat ütött tábort. Apaszd el a héten át.
 quest.bounty_weekly_goblin_purge.title = Goblintisztogatás
-quest.bounty_weekly_goblin_purge.flavor = Az odú folyton szaporodik. A ritkítása az egész hetet elviszi.
 quest.bounty_weekly_mine_adamantite.title = Adamantit Kvóta
 quest.bounty_weekly_mine_adamantite.flavor = Egy hetes szerződés a mély kohóknak. Töltsd ki a kvótát.
 quest.bounty_weekly_outlander.title = Outlander Fejvadászat
 quest.bounty_weekly_outlander.flavor = Outlander martalócok támadják a távoli tanyákat. Szorítsd vissza őket.
 quest.bounty_weekly_burnt_legion.title = Az Égett Légió
-quest.bounty_weekly_burnt_legion.flavor = Szénné égett holtak menetelnek elő a hamuvidékről. Szórd szét a légiót egyszer s mindenkorra.
 quest.bounty_weekly_wraiths.title = Lidérvadászat
 quest.bounty_weekly_wraiths.flavor = Túl sok a lidérc a környéken. Teríts le belőlük annyit, hogy az emberek újra útnak merjenek indulni.
 quest.bounty_weekly_werewolves.title = Telihold Alatt
 quest.bounty_weekly_werewolves.flavor = Egész héten telihold van, és a falka elszabadult. Vadászd le őket.
 quest.bounty_weekly_golems.title = Gólemtörő
-quest.bounty_weekly_golems.flavor = A romokban felkeltek a gólemek, és járkálnak. Zúzd vissza őket törmelékké.
 quest.bounty_weekly_train_swords.title = Kardmesterség
 quest.bounty_weekly_train_swords.flavor = Egy hét kardgyakorlat, minden áldott nap. Üss, amíg a karod magától nem tudja a dolgát.
 quest.bounty_weekly_train_defense.title = Tartsd a Vonalat
 quest.bounty_weekly_train_defense.flavor = Töltsd a hetet azzal, hogy ütéseket kapsz, és talpon maradsz. Vigyél kötszert.
 quest.bounty_weekly_sharks.title = Vérben Úszó Vizek
-quest.bounty_weekly_sharks.flavor = A halászok el akarják űzni a pörölycápákat a meleg zátonyokról. Ahol azok úsznak, ott nem marad semmi, amit érdemes kifogni.
 quest.bounty_weekly_leviathan.title = Bálnavadászat
-quest.bounty_weekly_leviathan.flavor = Valaki fent a parton bálnát akar, és senki más nem evez ki olyan messzire. Keresd meg a púpos bálnákat a nyílt vízen.
 quest.bounty_weekly_sand_skeletons.title = A Dűnék Csontjai
-quest.bounty_weekly_sand_skeletons.flavor = Homokkal söpört csontvázak kapaszkodnak fel, ahol a puszta elnyeli a holtakat. Töltsd a hetet azzal, hogy kitakarítod a temetett sereget a dűnékből.
 quest.bounty_weekly_frost_skeletons.title = A Fagyos Sereg
-quest.bounty_weekly_frost_skeletons.flavor = Fagyott csontvázak vonulnak le a gleccserekről. Törd szét őket, mielőtt elérik a völgyeket.
 
 # --- Bolti kirakatnevek + leírások (shop.<id>.title / .desc, konvenció szerint feloldva) ---
 shop.general.title = Token Shop
@@ -187,21 +171,14 @@ shop.featured_boost_excavation.desc = Egy rövid ideig gyorsabban gyűlik az Ás
 
 # --- Napi: új ölés ---
 quest.bounty_scorpion_sweep.title = Skorpiósöprés
-quest.bounty_scorpion_sweep.flavor = A skorpiók befészkelték magukat a dűnék alá, és a karavánok meg akarnak szabadulni tőlük. Tipord el a rajt.
 quest.bounty_cull_cactee.title = Vándorló Kakteák
-quest.bounty_cull_cactee.flavor = A kakteák kihúzták a gyökerüket, és a síkságon kóborolnak. Vágd ki őket, mielőtt elérik az utat.
 quest.bounty_toad_rumble.title = Varangyháború
-quest.bounty_toad_rumble.flavor = Az orrszarvú varangyok mindenkit elűznek az itatótól. Verd le a nagyokat.
 quest.bounty_hunt_crocodile.title = Krokodilvadászat
-quest.bounty_hunt_crocodile.flavor = A krokodilok beosontak a gázlóba, ahol az emberek átkelnek. Tisztítsd meg a partot, mielőtt valaki lábát veszti.
 quest.bounty_sabertooth_hunt.title = Kardfogúvadászat
-quest.bounty_sabertooth_hunt.flavor = Egy kardfogú falka elfoglalta a hegyi ösvényt. Tartsd a távolságot, és használj íjat.
 quest.bounty_raptor_cull.title = Raptorritkítás
-quest.bounty_raptor_cull.flavor = A barlangi raptorok falkában vadásznak az ásatás körül. Ritkítsd meg őket, hogy a bányászok dolgozhassanak.
 quest.bounty_ghoul_purge.title = Ghúltisztogatás
 quest.bounty_ghoul_purge.flavor = A ghúlok alulról vájják ki a régi temetőt. Tedd el a dögevőket egyszer s mindenkorra.
 quest.bounty_emberwulf_hunt.title = Parázsfarkas-vadászat
-quest.bounty_emberwulf_hunt.flavor = A parázsfarkasok lángra lobbantják a száraz fenyveseket, amerre csak járnak. Terítsd le őket, mielőtt a gerinc lángba borul.
 
 # --- Napi: új gyűjtés (bányászd és add le) ---
 quest.bounty_mine_silver.title = Ezüstszállítmány
@@ -209,13 +186,11 @@ quest.bounty_mine_silver.flavor = A pénzverdének kevés az ezüstje, és a viz
 
 # --- Heti: új ölés ---
 quest.bounty_weekly_fen_stalkers.title = A Láp Cserkészei
-quest.bounty_weekly_fen_stalkers.flavor = A lápi cserkészek folyton a mocsárba hurcolják a jószágot. Menj be utánuk.
 quest.bounty_weekly_feran_pack.title = A Feran Falka
 quest.bounty_weekly_feran_pack.flavor = Élesfogú Feranok foglalták el a gerincet, és mindenkire rátámadnak, aki átkel rajta. Vadászd le őket.
 quest.bounty_weekly_yeti.title = A Csúcsok Jetije
 quest.bounty_weekly_yeti.flavor = A jetik lejöttek a fehér csúcsokról, és a hágók már nem biztonságosak. Űzd vissza őket a hóba.
 quest.bounty_weekly_trillodon.title = A Trillodon
-quest.bounty_weekly_trillodon.flavor = Trillodonok tapossák le a dzsungelt a folyó és a gerinc között. Terítsd le a behemótokat.
 quest.bounty_weekly_spirits.title = Nyughatatlan Szellemek
 quest.bounty_weekly_spirits.flavor = A szellemek megint összegyűltek az elemi köröknél, és nem szeretik a látogatókat. Takarítsd ki őket.
 quest.bounty_weekly_voidspawn.title = Űrszülött Betörés
@@ -232,7 +207,6 @@ quest.bounty_weekly_goblin_duke.flavor = Egy Ürességmegszállta Grizzly kósz�
 quest.bounty_weekly_shadow_knight.title = Elesett Lovagok
 quest.bounty_weekly_shadow_knight.flavor = Csontváz lovagok járják még mindig a romokat a régi páncéljukban, feltartott pajzzsal. Vigyél barátokat, és valami nehezet.
 quest.bounty_weekly_broodmother.title = A Költőanya
-quest.bounty_weekly_broodmother.flavor = A dűnék minden Scarakja egyetlen duzzadt királynőből kel ki. Találd meg a mély fészekben, és öld meg.
 quest.bounty_weekly_gluttons.title = Falánkok Gyérítése
 quest.bounty_weekly_gluttons.flavor = A goblin falánkok felfalták a tábor téli készleteit. Gyérítsd őket, mielőtt visszajönnek repetáért.
 
@@ -291,7 +265,6 @@ quest.bounty_daily_essence.flavor = Az alkimistáknak fogytán az üvegezett él
 quest.bounty_quick_build.title = Gyors építés
 quest.bounty_quick_build.flavor = Pár falat fel kell húzni a következő műszak előtt. Segíts be.
 quest.bounty_quick_bones.title = Gyors csontozás
-quest.bounty_quick_bones.flavor = A csontvázak folyton felmásznak a fák szélénél. Verj le párat.
 quest.bounty_quick_ore.title = Gyors ásás
 quest.bounty_quick_ore.flavor = A kovácsok rezet akarnak, méghozzá most. Fejts ki egy eret.
 quest.bounty_quick_logs.title = Gyors favágás
@@ -301,7 +274,6 @@ quest.bounty_quick_catch.flavor = Épp annyi hal, hogy teljen az üst. Dobd be a
 quest.bounty_quick_cull.title = Gyors gyérítés
 quest.bounty_quick_cull.flavor = Megint baj van az út mellett. Takaríts el mindent, ami ott ólálkodik.
 quest.bounty_quick_rot.title = Gyors Rothadás
-quest.bounty_quick_rot.flavor = A nyughatatlan holtak ismét sűrűn járőröznek az út mellett. Terítsd le párat, mielőtt a járőr csapat érkezik.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = A piac törzsvendége
@@ -314,8 +286,5 @@ board.grade.seasonal = Szezonális
 
 # --- Napi tábla: Mindenszentek Éje kísértetjárás-szerződések ---
 quest.bounty_haunt_ghouls.title = Ghúlszezon
-quest.bounty_haunt_ghouls.flavor = A kongó ghúlok csak akkor másznak elő, amikor égnek a tökök, és egyenesen az utaknak tartanak. Tedd vissza őket a földbe, mielőtt véget ér a szezon.
 quest.bounty_haunt_skeletons.title = Tökfejek
-quest.bounty_haunt_skeletons.flavor = A csontvázak rászoktak, hogy faragott tököt hordjanak, és minden éjjel a tanyaházakra vigyorogva járják a földeket. Üsd le a fejüket, és küldd vissza a csontokat a föld alá.
 quest.bounty_haunt_souls.title = Bolyongó lelkek
-quest.bounty_haunt_souls.flavor = Az elveszett lelkek sötétedés után a fák között sodródnak, és a hazautat keresik. Adj nekik nyugodalmat, mielőtt valamelyik utánamegy valakinek a városba.

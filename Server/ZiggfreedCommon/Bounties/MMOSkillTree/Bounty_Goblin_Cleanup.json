@@ -3,7 +3,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_goblin_cleanup.title",
-    "FlavorKey": "quest.bounty_goblin_cleanup.flavor"
+    "FlavorKey": "quest.bounty_goblin_cleanup.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Goblin*" ] }
   },
   "Boards": [
     {

@@ -3,7 +3,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_quick_rot.title",
-    "FlavorKey": "quest.bounty_quick_rot.flavor"
+    "FlavorKey": "quest.bounty_quick_rot.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Zombie*" ] }
   },
   "Boards": [
     {

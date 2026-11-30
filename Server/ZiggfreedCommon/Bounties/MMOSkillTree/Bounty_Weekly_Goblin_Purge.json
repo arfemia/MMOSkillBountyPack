@@ -3,7 +3,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_goblin_purge.title",
-    "FlavorKey": "quest.bounty_weekly_goblin_purge.flavor"
+    "FlavorKey": "quest.bounty_weekly_goblin_purge.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Goblin*" ] }
   },
   "Boards": [
     {

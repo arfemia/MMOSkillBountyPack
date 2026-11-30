@@ -3,7 +3,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_haunt_ghouls.title",
-    "FlavorKey": "quest.bounty_haunt_ghouls.flavor"
+    "FlavorKey": "quest.bounty_haunt_ghouls.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Hallows_Eve_Hollow_Ghoul", "@when:Hallows_Eve_Hollow_Ghoul" ] }
   },
   "Boards": [
     {

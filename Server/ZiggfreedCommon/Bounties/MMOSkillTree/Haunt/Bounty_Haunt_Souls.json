@@ -3,7 +3,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_haunt_souls.title",
-    "FlavorKey": "quest.bounty_haunt_souls.flavor"
+    "FlavorKey": "quest.bounty_haunt_souls.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Hallows_Eve_Lost_Soul", "@when:Hallows_Eve_Lost_Soul" ] }
   },
   "Boards": [
     {

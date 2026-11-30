@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_hunt_crocodile.title",
-    "FlavorKey": "quest.bounty_hunt_crocodile.flavor"
+    "FlavorKey": "quest.bounty_hunt_crocodile.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Crocodile" ] }
   },
   "Boards": [
     {

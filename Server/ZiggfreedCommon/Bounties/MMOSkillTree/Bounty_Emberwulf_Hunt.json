@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_emberwulf_hunt.title",
-    "FlavorKey": "quest.bounty_emberwulf_hunt.flavor"
+    "FlavorKey": "quest.bounty_emberwulf_hunt.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Emberwulf" ] }
   },
   "Boards": [
     {

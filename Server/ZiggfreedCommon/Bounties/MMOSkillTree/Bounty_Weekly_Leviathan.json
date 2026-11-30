@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_leviathan.title",
-    "FlavorKey": "quest.bounty_weekly_leviathan.flavor"
+    "FlavorKey": "quest.bounty_weekly_leviathan.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Whale*" ] }
   },
   "Boards": [
     {

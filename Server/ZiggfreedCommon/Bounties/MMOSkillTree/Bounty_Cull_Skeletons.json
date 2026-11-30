@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_cull_skeletons.title",
-    "FlavorKey": "quest.bounty_cull_skeletons.flavor"
+    "FlavorKey": "quest.bounty_cull_skeletons.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Skeleton*" ] }
   },
   "Boards": [
     {
