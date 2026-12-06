@@ -16,7 +16,7 @@
     "Factors": [
       {
         "Factor": "hytale:stat",
-        "Param": "MMO_Level_EXCAVATION",
+        "Param": "Level_Excavation",
         "Min": 1
       }
     ]
@@ -37,10 +37,10 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "EXCAVATION",
-          "Amount": 2000
+          "Track": "Excavation",
+          "Price": "Board"
         }
       }
     ]

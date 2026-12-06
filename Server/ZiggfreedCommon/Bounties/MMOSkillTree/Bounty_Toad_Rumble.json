@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_toad_rumble.title",
-    "FlavorKey": "quest.bounty_toad_rumble.flavor"
+    "FlavorKey": "quest.bounty_toad_rumble.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Toad_Rhino*" ] }
   },
   "Boards": [
     {
@@ -27,11 +28,11 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 650,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "MaxLevel": 35,
+          "Category": "Combat,Magic"
         }
       }
     ]

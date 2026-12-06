@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_boar_hunt.title",
-    "FlavorKey": "quest.bounty_boar_hunt.flavor"
+    "FlavorKey": "quest.bounty_boar_hunt.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Boar" ] }
   },
   "Boards": [
     {
@@ -27,11 +28,11 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 600,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "MaxLevel": 35,
+          "Category": "Combat,Magic"
         }
       }
     ]

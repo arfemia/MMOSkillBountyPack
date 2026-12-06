@@ -1,6 +1,6 @@
 # MMO Skill Bounty Pack
 
-A standalone Hytale content pack for the [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree) mod (1.7.1+) and ZiggfreedCommon (2.3.0+), on a Hytale Update 7 server. It ships the entire **bounty board** and **shop** content: three boards (Daily, Weekly, and a fast-rotating Bihourly), the contract pool with localized titles and flavor, the reusable contract skeletons, the Bounty Token wallet, two storefronts with their rotating shelves and offers, and the in-world blocks (all wall posters).
+A standalone Hytale content pack for the [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree) mod (2.0.0+) and ZiggfreedCommon (3.0.0+), on a Hytale Update 7 server. It ships the entire **bounty board** and **shop** content: three boards (Daily, Weekly, and a fast-rotating Bihourly), the contract pool with localized titles and flavor, the reusable contract skeletons, the Bounty Token wallet, two storefronts with their rotating shelves and offers, and the in-world blocks (all wall posters).
 
 The mod jar and ZiggfreedCommon ship the *engines* (the commerce module, the pages, the registered interaction types, the commands). They ship no content, so this pack is what makes bounties and shops appear. It is a **hard dependency** on both, declared in `manifest.json`.
 
@@ -41,7 +41,7 @@ Each board has its own placeable block. The block's interaction reads the board 
 
 ## Author your own
 
-- **A contract** is a file under `Bounties/MMOSkillTree/` naming one of the ten skeletons as its `Parent`, its board memberships as `Boards`, and its steps and pay. Give it a `quest.<id>.title` and `quest.<id>.flavor` in `mmoskilltree.lang`, and reward both a `Currency` and an experience payout (an `Mmo_Lamp` on a kill contract, an `Mmo_Xp` otherwise). A boss contract (`Bounty_Encounter`) names an encounter script id, or no target at all for any boss, and pays everyone the fight credited.
+- **A contract** is a file under `Bounties/MMOSkillTree/` naming one of the ten skeletons as its `Parent`, its board memberships as `Boards`, and its steps and pay. Give it a `quest.<id>.title` and `quest.<id>.flavor` in `mmoskilltree.lang`, and reward both a `Currency` and an experience payout (a Practice Lamp, `Track_Lamp`, on a kill contract, a `Track` reward otherwise, both priced in minutes of play). A boss contract (`Bounty_Encounter`) names an encounter script id, or no target at all for any boss, and pays everyone the fight credited.
 - **A board** is a schedule file under `Boards/MMOSkillTree/`; its file name is the board id contracts name.
 - **An offer** is a file under `ShopEntries/MMOSkillTree/` (static by default; add a `Pool` group to rotate it). **A shelf** is a schedule file under `ShopPools/MMOSkillTree/` with the same cadence, selection and reroll shape a board uses. **A family of near-identical offers** is one file under `ShopEntryGenerators/MMOSkillTree/`.
 - **A broker NPC** is a native Hytale role under `Server/NPC/Roles/Passive/`, and it decides only the look, the nameplate and the press-F prompt. Which screen opens comes from the **placement** that stands the character up, so this pack ships the six roles and no placements: none of them appears until you author one at `Server/ZiggfreedCommon/NpcPlacements/<YourId>.json` naming a role plus `"Interact": {"Open": {"Type": "Mmo_Board", "Board": "Daily"}}` (or `"Mmo_Shop"` with a `Shop`). Each role file's `$Comment` carries the full recipe with its own id filled in. Manage what is standing with `/mmonpc list|enable|disable`.
@@ -59,7 +59,7 @@ Everything below is data. You write JSON files and `.lang` lines; no code is inv
 - **The type decides the lifecycle.** A contract is never handed out on its own, never takes a slot in the quest log, repeats on whatever its board's schedule says, and is handed in at the board that posted it. None of that is authorable, which is why a contract file is only a few lines long. The one payout choice you make is `Auto` or `Claim`; every contract here parks its pay under `Claim`, so the reward survives the board turning over.
 - **A board is a rotating view over the contract pool.** It declares a cadence, a selection rule and some slots, and draws one contract per slot each period. The draw is seeded from the clock, so every player sees the same board and a restart changes nothing.
 - **Membership is typed.** A contract lists `{"Board": "Daily", "Difficulty": "Hard", "Weight": 1}` for each board that can post it. `Difficulty` is a free word you invent; it is matched against a board slot's own `Difficulty`, and it is also the band a board gates through `AcceptRequires`. An entry can carry an `AcceptRequires` of its own, which stands in place of the band's gate on that board for that one contract: `{}` opens it to everyone, and leaving it out keeps the band's gate.
-- **A requirement is a bound on a factor.** `Requires` holds `Factors` (numeric bounds), `Permission`, `Quests`, and `AllOf` / `AnyOf` / `Not` groups to combine them. MMO Skill Tree answers `hytale:stat` for its own numbers, so `MMO_Level_MINING` and `MMO_CombatLevel` are just parameters.
+- **A requirement is a bound on a factor.** `Requires` holds `Factors` (numeric bounds), `Permission`, `Quests`, and `AllOf` / `AnyOf` / `Not` groups to combine them. MMO Skill Tree answers `hytale:stat` for its own numbers, so `Level_Mining` and `CombatLevel` are just parameters.
 - **A price is a `Cost`:** `{"Currencies": {...}, "Items": [...], "Combine": "All"}`. The same object prices an offer or a reroll. `All` (the default) charges every part; `Any` charges the first one the player can afford.
 
 ### A contract
@@ -69,15 +69,17 @@ One file in `Bounties/MMOSkillTree/`:
 ```json
 { "Parent": "Bounty_Kill",
   "Text": { "TitleKey": "quest.bounty_slay_zombies.title",
-            "FlavorKey": "quest.bounty_slay_zombies.flavor" },
+            "FlavorKey": "quest.bounty_slay_zombies.flavor_where",
+            "TextArgs": { "Flavor": [ "@found:Zombie*" ] } },
   "Boards": [ { "Board": "Daily", "Difficulty": "Normal", "Weight": 2 } ],
   "Objectives": { "main": { "Target": "Zombie", "Amount": 12 } },
   "Rewards": { "Claim": [ { "Kind": "Currency", "Params": { "Currency": "bounty_token", "Amount": 150 } },
-                          { "Kind": "Mmo_Lamp", "Params": { "Amount": 1200, "Picks": 1, "Skills": "COMBAT" } } ] } }
+                          { "Kind": "Track_Lamp", "Params": { "Price": "Board", "MaxLevel": 60, "Category": "Combat,Magic" } } ] } }
 ```
 
 - **`Parent`** names one of the ten skeletons below. A skeleton supplies the step kind, the match mode and the shape of the pay. `Objectives` merges per step name, so naming `main` retunes that one step and keeps the rest.
-- **`Rewards.Claim`** is one leaf, so writing it replaces the skeleton's list instead of adding to it. Give a contract a `Currency` reward and an experience reward, except on the Bihourly board and the `Training` band (see the pay note below). A kill contract pays its combat experience as an `Mmo_Lamp` with `Picks` 1 and `Skills` `COMBAT`, so the player rubs the lamp and puts the XP into the combat skill they fight with. Every other experience reward, a kill contract's Defense or Acrobatics pay included, is an `Mmo_Xp` in one named skill.
+- **`Rewards.Claim`** is one leaf, so writing it replaces the skeleton's list instead of adding to it. Give a contract a `Currency` reward and an experience reward, except on the Bihourly board and the `Training` band (see the pay note below). A kill contract pays its combat experience as a Practice Lamp (`Track_Lamp`) with `Category` `Combat,Magic`, so the player uses the lamp and puts the experience into the combat skill or school they fight with. Every other experience reward, a kill contract's Defense or Acrobatics pay included, is a `Track` reward in one named skill (`Track`).
+- **Experience is priced in minutes of play**, never a flat amount: `Price` names a row of CommonLib's XP price table, and the minutes are worked out at the player's own level when the contract is earned. The board decides the row (`Board_Quick` for the Bihourly board, `Board` for the Daily board, `Board_Weekly` for the Weekly board), and the band decides `MaxLevel`, the highest level the pay is priced at, so an easy job stops paying more past it: Training 20, Easy 35, Normal and Seasonal 60, and no cap on Hard. Retune the minutes for every contract at once on the XP Prices screen of `/zigadmin`, or write `Minutes` on one reward to set it apart.
 - **Step wording is generated.** The game builds a localized "Defeat 12 Zombie" from the step itself in every language. Author `TextKey` on a step only when the generated line would read badly.
 - **`Weight`** biases the draw against other contracts competing for the same slot. Unwritten means 1, and 2 is twice as likely.
 - **Item payouts are safe here**, because a contract always waits at the board until the player presses Claim, so they can clear inventory space first. `Bounty_Cache_Copper` is the worked example. A `Command` reward must use the named form `/give {player} <item> --quantity=N`; Hytale's give command ignores a positional quantity.
@@ -111,7 +113,7 @@ A gather-and-deliver contract retunes both steps by name. Keep the delivered cou
   "Objectives": { "gather": { "Target": "Ore_Iron", "Amount": 25 },
                   "deliver": { "Target": "Ore_Iron", "Amount": 10 } },
   "Rewards": { "Claim": [ { "Kind": "Currency", "Params": { "Currency": "bounty_token", "Amount": 170 } },
-                          { "Kind": "Mmo_Xp", "Params": { "Skill": "MINING", "Amount": 1400 } } ] } }
+                          { "Kind": "Track", "Params": { "Track": "Mining", "Price": "Board", "MaxLevel": 60 } } ] } }
 ```
 
 For an ore, the mined block and the returned item share an id. Check any `Target` against the item ids in the game's own assets. A mining contract whose block has no clean single item to hand in (stone, wood) stays on `Bounty_Gather`.
@@ -120,7 +122,7 @@ The shipped mining contracts ask for a Mining level instead of the band's combat
 
 ```json
 "Boards": [ { "Board": "Daily", "Difficulty": "Normal", "Weight": 2,
-              "AcceptRequires": { "Factors": [ { "Factor": "hytale:stat", "Param": "MMO_Level_MINING", "Min": 25 } ] } } ]
+              "AcceptRequires": { "Factors": [ { "Factor": "hytale:stat", "Param": "Level_Mining", "Min": 25 } ] } } ]
 ```
 
 A training contract pairs its step with a bound on the same skill in its own `Requires`. The board checks a contract's `Requires` on every board it hangs on, after the board's own gate and the entry's (or the band's), so a server without that skill never lets anyone take it. `Min 1` is every player's starting level, so it locks nobody out; raise it to save a contract for players further along. The shipped training contracts in the Normal and Hard bands open their entry with an empty `AcceptRequires`, so anyone can take them whatever the band asks:
@@ -129,7 +131,7 @@ A training contract pairs its step with a bound on the same skill in its own `Re
 { "Parent": "Bounty_Xp",
   "Text": { "TitleKey": "quest.bounty_train_mining.title", "FlavorKey": "quest.bounty_train_mining.flavor" },
   "Boards": [ { "Board": "Daily", "Difficulty": "Normal", "Weight": 1, "AcceptRequires": {} } ],
-  "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "MMO_Level_MINING", "Min": 1 } ] },
+  "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "Level_Mining", "Min": 1 } ] },
   "Objectives": { "main": { "Target": "MINING", "Amount": 3000 } },
   "Rewards": { "Claim": [ ... ] } }
 ```
@@ -161,7 +163,8 @@ A seasonal contract is posted only while a calendar event runs. Put the event's 
 
 ```json
 { "Parent": "Bounty_Kill",
-  "Text": { "TitleKey": "quest.bounty_haunt_ghouls.title", "FlavorKey": "quest.bounty_haunt_ghouls.flavor" },
+  "Text": { "TitleKey": "quest.bounty_haunt_ghouls.title", "FlavorKey": "quest.bounty_haunt_ghouls.flavor_where",
+            "TextArgs": { "Flavor": [ "@found:Hallows_Eve_Hollow_Ghoul" ] } },
   "Boards": [ { "Board": "Daily", "Difficulty": "Seasonal", "Weight": 1 } ],
   "Requires": { "Factors": [ { "Factor": "ziggfreedcommon:feature", "Param": "Hallows_Eve_Live", "Min": 1 } ] },
   "Objectives": { "main": { "Target": "Hallows_Eve_Hollow_Ghoul", "Amount": 6 } },
@@ -188,8 +191,8 @@ ZiggfreedCommon answers `<Event>_Live` for every calendar event a pack ships: on
   "Currencies": [ "Bounty_Token", "Life_Essence" ],
   "Reroll": { "Cost": { "Currencies": { "Bounty_Token": 25 } }, "MaxPerPeriod": 3 },
   "AcceptRequires": {
-    "Normal": { "Factors": [ { "Factor": "hytale:stat", "Param": "MMO_CombatLevel", "Min": 25 } ] },
-    "Hard":   { "Factors": [ { "Factor": "hytale:stat", "Param": "MMO_CombatLevel", "Min": 60 } ] } } }
+    "Normal": { "Factors": [ { "Factor": "hytale:stat", "Param": "CombatLevel", "Min": 25 } ] },
+    "Hard":   { "Factors": [ { "Factor": "hytale:stat", "Param": "CombatLevel", "Min": 60 } ] } } }
 ```
 
 - **`Rotation` is `Period` or `Every`, never both.** Authoring both is a validator error. `Period` is a calendar cadence, `Daily` or `Weekly`, counted from a fixed UTC boundary so everybody's board turns over at the same moment. `Weekly` starts on Monday unless a `Weekday` says otherwise. `Every` is a plain repeating span in whole units that add up: `{"Hours": 2}` is the Bihourly board. `OffsetMinutes` moves the rollover past the boundary; 240 puts a daily at 04:00 UTC.
@@ -238,7 +241,7 @@ An **offer** (`ShopEntries/MMOSkillTree/<Id>.json`) is one thing on sale:
   "Listing": { "Category": "boosts", "SortOrder": 20 },
   "Cost": { "Currencies": { "Bounty_Token": 150 } },
   "Limits": { "Daily": 3 },
-  "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "MMO_Level_MINING", "Min": 1 } ] },
+  "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "Level_Mining", "Min": 1 } ] },
   "Rewards": [ { "Kind": "Mmo_Boost_Token",
                  "Params": { "Skill": "MINING", "Multiplier": "3.0", "DurationMinutes": "20" } } ] }
 ```
@@ -247,8 +250,8 @@ An **offer** (`ShopEntries/MMOSkillTree/<Id>.json`) is one thing on sale:
 - **`Pool`** puts an offer on a rotating shelf: `{"Id": "Featured", "Tier": "<x>", "Weight": 2}`. Leave it out and the offer is static and always listed. An offer with no `Tier` fits an unslotted draw but no filtered slot, so an offer on a fully slotted shelf needs one.
 - **`Limits`** is `{"Daily": N, "Total": N}`, two independent caps; leave one out for no such cap. Counts are kept per player on the server under the offer's id, so renaming an offer starts its counts over.
 - **`Cost`** can name items as well as wallets. `Life_Essence` is item-backed, so a price in it means the player must be carrying that many.
-- **`Rewards`** use the shared kinds: `Item`, `Command`, `Currency`, `Mmo_Xp`, `Mmo_Lamp` and `Mmo_Boost_Token`. Item payouts are checked against inventory space before anything is charged, so they cannot be lost.
-- **Icons come free where the payout implies one.** With no `Icon`, an offer takes its art from its first reward: a `Currency` reward shows the wallet's icon, a `Command` `/give` shows the given item, and an `Mmo_Xp` reward for a concrete skill shows that skill's icon. An `Icon` you write always wins, and it inherits: `Xp_Packet` sets the purple crystal, so every generated packet wears it. Drop the `Icon` from the base if you would rather each packet show its own skill.
+- **`Rewards`** use the shared kinds: `Item`, `Command`, `Currency`, `Track`, `Track_Lamp` and `Mmo_Boost_Token`. Experience is always a `Track` reward or a Practice Lamp (`Track_Lamp`) priced in minutes of play by a row of the XP price table (the packets below use `Shop_Small`, `Shop` and `Shop_Large`), never a flat amount. Item payouts are checked against inventory space before anything is charged, so they cannot be lost.
+- **Icons come free where the payout implies one.** With no `Icon`, an offer takes its art from its first reward: a `Currency` reward shows the wallet's icon and a `Command` `/give` shows the given item. An `Icon` you write always wins, and it inherits: `Xp_Packet` sets the purple crystal, so every generated packet wears it.
 - **Validate** with `/mmoshop validate`. It reports a missing or disabled cost currency, a non-positive cost, an unknown reward kind, an empty rewards list, an offer that names no storefront, an unknown `Pool.Id`, and, for shelves, empty pools, unfillable slots and oversubscribed pools.
 
 **Keep numbers out of lang values.** Never put an amount, a duration, a multiplier, a quantity or a currency's name into a `.lang` value. A balance change should never need a translation edit. The page shows localized reward and cost lines with their own numbers, so a title or blurb only describes flavor: "Mining Rush", not "Mining Rush (3x, 20m)"; "a featured batch of bottled life", not "64 Life Essence". Only `currency.<id>.name` may carry a currency's name, and an item-backed wallet needs none because its name comes from the backing item.
@@ -263,23 +266,25 @@ An **offer** (`ShopEntries/MMOSkillTree/<Id>.json`) is one thing on sale:
   "ForEach": [
     { "Token": "skill", "Source": "mmoskilltree:skills" },
     { "Token": "tier", "Values": [
-      { "tier": "lesser",  "tokens": 75,  "essence": 45,  "xp": "1500",  "minLevel": 1,  "order": 40, "daily": 3 },
-      { "tier": "greater", "tokens": 165, "essence": 100, "xp": "7500",  "minLevel": 30, "order": 42, "daily": 3 },
-      { "tier": "master",  "tokens": 330, "essence": 150, "xp": "40000", "minLevel": 60, "order": 44, "daily": 2 } ] } ],
+      { "tier": "lesser",  "tokens": 75,  "essence": 45,  "price": "Shop_Small", "maxLevel": 30, "minLevel": 1,  "order": 40, "daily": 3 },
+      { "tier": "greater", "tokens": 165, "essence": 100, "price": "Shop",       "maxLevel": 60, "minLevel": 30, "order": 42, "daily": 3 },
+      { "tier": "master",  "tokens": 330, "essence": 150, "price": "Shop_Large", "maxLevel": 0,  "minLevel": 60, "order": 44, "daily": 2 } ] } ],
   "Child": {
     "Text": { "TitleKey": "shop.xp_packet.{tier}.title", "TextArgs": { "Title": [ "{skill}" ] } },
     "Cost": { "Currencies": { "bounty_token": "{tokens}", "life_essence": "{essence}" } },
     "Limits": { "Daily": "{daily}" },
     "Pool": { "Id": "XpExchange", "Tier": "{tier}" },
-    "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "MMO_Level_{skill}", "Min": "{minLevel}" } ] },
-    "Rewards": [ { "Kind": "Mmo_Xp", "Params": { "Skill": "{skill}", "Amount": "{xp}" } } ] } }
+    "Requires": { "Factors": [ { "Factor": "hytale:stat", "Param": "Level_{skill}", "Min": "{minLevel}" } ] },
+    "Rewards": [ { "Kind": "Track", "Params": { "Track": "{skill}", "Price": "{price}", "MaxLevel": "{maxLevel}" } } ] } }
 ```
+
+A packet pays minutes of play in its skill at the buyer's own level when bought: `price` names the row and `maxLevel` the highest level a size is priced at (0 for none), so a lesser packet stops paying more past 30 and a master one never does.
 
 (The shipped file also sets `Listing` on the child; it is trimmed here for length.)
 
 - **`Base`** is an ordinary `Abstract` offer (`Xp_Packet`) that carries what every packet shares: the storefront, the shelf and the icon. It has no numbers, because every number differs per skill and per size.
 - **`ForEach`** is a list of axes. `Source` reads a list some mod supplies (`mmoskilltree:skills` is every active skill), so a skill added later gets its packets with no edit here. `Values` binds several tokens on one row, so "the greater packet costs 165 and wants level 30" is stated once.
-- **Substitution covers every string value, every object key, and `IdPattern`.** Substituting a key is how each packet's requirement names its own level channel, `MMO_Level_{skill}`. A value that is exactly one token keeps that token's type.
+- **Substitution covers every string value, every object key, and `IdPattern`.** Substituting a key is how each packet's requirement names its own skill's level, `Level_{skill}`. A value that is exactly one token keeps that token's type.
 - **A token nothing binds is an error**, and that one offer is skipped with the file named.
 - **`Text.TextArgs`** lets one written line serve the whole family: `shop.xp_packet.{tier}.title` is translated once per size and the skill fills `{0}`.
 - **To override one generated packet,** write an explicit `ShopEntries` file with that generated id. An authored file beats a generated offer of the same id, and the load reports the collision, so a too-coarse `IdPattern` is never mistaken for a deliberate special case.
@@ -333,4 +338,4 @@ To add a broker for a new board `<x>`, copy `MMO_Bounty_Daily.json` to `MMO_Boun
 
 ## Requires
 
-A Hytale Update 7 server, MMO Skill Tree 1.7.1 or newer, and ZiggfreedCommon 2.3.0 or newer.
+A Hytale Update 7 server, MMO Skill Tree 2.0.0 or newer, and ZiggfreedCommon 3.0.0 or newer.

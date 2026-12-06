@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_fen_stalkers.title",
-    "FlavorKey": "quest.bounty_weekly_fen_stalkers.flavor"
+    "FlavorKey": "quest.bounty_weekly_fen_stalkers.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Fen_Stalker" ] }
   },
   "Boards": [
     {
@@ -27,11 +28,11 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 5000,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board_Weekly",
+          "MaxLevel": 60,
+          "Category": "Combat,Magic"
         }
       }
     ]

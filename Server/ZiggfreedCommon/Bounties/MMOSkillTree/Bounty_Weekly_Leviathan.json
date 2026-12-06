@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_leviathan.title",
-    "FlavorKey": "quest.bounty_weekly_leviathan.flavor"
+    "FlavorKey": "quest.bounty_weekly_leviathan.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Whale*" ] }
   },
   "Boards": [
     {
@@ -28,11 +29,10 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 9000,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board_Weekly",
+          "Category": "Combat,Magic"
         }
       }
     ]

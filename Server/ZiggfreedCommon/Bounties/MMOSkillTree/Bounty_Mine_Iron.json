@@ -14,7 +14,7 @@
         "Factors": [
           {
             "Factor": "hytale:stat",
-            "Param": "MMO_Level_MINING",
+            "Param": "Level_Mining",
             "Min": 25
           }
         ]
@@ -41,10 +41,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "MINING",
-          "Amount": 1400
+          "Track": "Mining",
+          "Price": "Board",
+          "MaxLevel": 60
         }
       }
     ]

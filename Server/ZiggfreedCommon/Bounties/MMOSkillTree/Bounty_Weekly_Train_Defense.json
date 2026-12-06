@@ -16,7 +16,7 @@
     "Factors": [
       {
         "Factor": "hytale:stat",
-        "Param": "MMO_Level_DEFENSE",
+        "Param": "Level_Defense",
         "Min": 1
       }
     ]
@@ -37,10 +37,11 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": 5000
+          "Track": "Defense",
+          "Price": "Board_Weekly",
+          "MaxLevel": 60
         }
       }
     ]

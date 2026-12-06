@@ -27,17 +27,19 @@
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "ACROBATICS",
-          "Amount": 750
+          "Track": "Acrobatics",
+          "Price": "Board",
+          "MaxLevel": 20
         }
       },
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "DEFENSE",
-          "Amount": 750
+          "Track": "Defense",
+          "Price": "Board",
+          "MaxLevel": 20
         }
       }
     ]

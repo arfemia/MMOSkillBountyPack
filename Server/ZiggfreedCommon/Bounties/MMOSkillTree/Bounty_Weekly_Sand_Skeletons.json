@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_weekly_sand_skeletons.title",
-    "FlavorKey": "quest.bounty_weekly_sand_skeletons.flavor"
+    "FlavorKey": "quest.bounty_weekly_sand_skeletons.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Skeleton_Sand*" ] }
   },
   "Boards": [
     {
@@ -28,11 +29,11 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 5000,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board_Weekly",
+          "MaxLevel": 60,
+          "Category": "Combat,Magic"
         }
       }
     ]

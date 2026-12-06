@@ -1,5 +1,5 @@
 {
-  "$Comment": "The standing premium beside the rotating packets: every skill at once, once a day. It names no shelf, so it is always on sale - which is what keeps a reliable sink on the page no matter which single-skill packets the shelf happens to draw today.",
+  "$Comment": "The standing premium beside the rotating packets: a Practice Lamp the buyer points at three skills of their choice, once a day, each pick the Shop row of the XP price table (half an hour of play at the buyer's own level there). It names no shelf, so it is always on sale - which is what keeps a reliable sink on the page no matter which single-skill packets the shelf happens to draw today. The id keeps its old name because purchase counts are filed under it. Retune the minutes on the XP Prices screen of /zigadmin, the picks here.",
   "Parent": "Xp_Packet",
   "Text": {
     "TitleKey": "shop.xp_all_skills.title",
@@ -19,10 +19,10 @@
   },
   "Rewards": [
     {
-      "Kind": "Mmo_Xp",
+      "Kind": "Track_Lamp",
       "Params": {
-        "Skill": "ALL",
-        "Amount": 2500
+        "Price": "Shop",
+        "Picks": 3
       }
     }
   ]

@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_emberwulf_hunt.title",
-    "FlavorKey": "quest.bounty_emberwulf_hunt.flavor"
+    "FlavorKey": "quest.bounty_emberwulf_hunt.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Emberwulf" ] }
   },
   "Boards": [
     {
@@ -27,11 +28,10 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 2700,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "Category": "Combat,Magic"
         }
       }
     ]

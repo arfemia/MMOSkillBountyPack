@@ -38,11 +38,10 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 12000,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board_Weekly",
+          "Category": "Combat,Magic"
         }
       }
     ]

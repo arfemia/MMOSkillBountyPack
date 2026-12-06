@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_bear_hunt.title",
-    "FlavorKey": "quest.bounty_bear_hunt.flavor"
+    "FlavorKey": "quest.bounty_bear_hunt.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Bear_Grizzly,Bear_Polar,Bear_Voidtaken" ] }
   },
   "Boards": [
     {
@@ -33,11 +34,10 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 2500,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "Category": "Combat,Magic"
         }
       }
     ]

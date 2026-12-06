@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_quick_bones.title",
-    "FlavorKey": "quest.bounty_quick_bones.flavor"
+    "FlavorKey": "quest.bounty_quick_bones.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Skeleton*" ] }
   },
   "Boards": [
     {
@@ -20,11 +21,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 400,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board_Quick",
+          "MaxLevel": 35,
+          "Category": "Combat,Magic"
         }
       }
     ]

@@ -7,31 +7,22 @@
 
 # --- Täglich: Töten ---
 quest.bounty_swat_bats.title = Fledermäuse zerschlagen
-quest.bounty_swat_bats.flavor = Die Fledermäuse in den Höhlen lassen die Bergleute bei jedem Schatten zusammenzucken. Räum mit ihnen auf.
 quest.bounty_clear_spiders.title = Netze beseitigen
 quest.bounty_clear_spiders.flavor = Spinnen haben die alten Pfade zugesponnen. Schaffe einen Durchgang, bevor jemand kopfüber in eines läuft.
 quest.bounty_slay_zombies.title = Zombie-Keulung
-quest.bounty_slay_zombies.flavor = Die ruhelosen Toten wandern zu nah an die Straße. Lege sie wieder um.
 quest.bounty_cull_skeletons.title = Knochen klappern lassen
-quest.bounty_cull_skeletons.flavor = Jede Dämmerung klettern Skelette aus den Grabhügeln. Schicke sie in Stücken zurück.
 quest.bounty_hunt_wolves.title = Wolfsjagd
 quest.bounty_hunt_wolves.flavor = Die Wölfe waren wieder bei den Schafen. Bring das Rudel zur Strecke.
 quest.bounty_goblin_cleanup.title = Goblin-Säuberung
-quest.bounty_goblin_cleanup.flavor = Goblins überfallen wieder die Versorgungskarren. Räume den Bau aus, dann überlegen sie es sich zweimal.
 quest.bounty_cull_scaraks.title = Scarak-Keulung
-quest.bounty_cull_scaraks.flavor = Scaraks quellen aus den Dünen empor. Dezimiere sie, solange sie noch verstreut sind.
 quest.bounty_hunt_trork.title = Trork-Jagd
 quest.bounty_hunt_trork.flavor = Trorks kommen immer wieder aus ihren Lagern in den Hügeln herunter und überfallen die Straße. Geh hinauf und stell dich ihnen.
 quest.bounty_bear_hunt.title = Bärenjagd
-quest.bounty_bear_hunt.flavor = Große Bären haben den Nordpfad in Besitz genommen. Diese hier ist nur etwas für eine ruhige Hand.
 quest.bounty_smash_ogres.title = Vielfraß zerschmettern
 quest.bounty_smash_ogres.flavor = Die Zimmerleute haben die Palisade diese Woche zweimal neu gebaut. Bring die Goblin-Vielfraße zu Fall, die sie umreißen.
 quest.bounty_snapdragon_hunt.title = Snapdragon-Jagd
-quest.bounty_snapdragon_hunt.flavor = Die Dschungelpfade gehören den Snapdragons, und die Jäger gehen nicht in ihre Nähe. Erleg ein paar, und pass auf den Biss auf.
 quest.bounty_burnt_skeletons.title = Asche und Knochen
-quest.bounty_burnt_skeletons.flavor = Verkohlte Skelette wandern aus verbrannten Ruinen, immer noch glimmend. Leg die verbrannten Toten zurück zur Ruhe.
 quest.bounty_boar_hunt.title = Wildschweinjagd
-quest.bounty_boar_hunt.flavor = Wildschweine zertreten die Äcker und spießen jeden auf, der zu nah kommt. Dünne die Rotte aus, bevor die Ernte kommt.
 
 # --- Täglich: Sammeln ---
 quest.bounty_mine_stone.title = Steinbrucharbeit
@@ -71,31 +62,24 @@ quest.bounty_weekly_slay_zombies.flavor = Eine ganze Woche ruheloser Toter. Halt
 quest.bounty_weekly_hunt_trork.title = Trork-Kriegsbande
 quest.bounty_weekly_hunt_trork.flavor = Eine ganze Kriegsbande hat ihr Lager aufgeschlagen. Schmälere sie im Laufe der Woche.
 quest.bounty_weekly_goblin_purge.title = Goblin-Säuberung
-quest.bounty_weekly_goblin_purge.flavor = Der Bau brütet ständig nach. Ihn auszudünnen dauert die ganze Woche.
 quest.bounty_weekly_mine_adamantite.title = Adamantit-Quote
 quest.bounty_weekly_mine_adamantite.flavor = Ein wochenlanger Vertrag für die tiefen Schmieden. Erfülle die Quote.
 quest.bounty_weekly_outlander.title = Outlander-Kopfgeld
 quest.bounty_weekly_outlander.flavor = Outlander-Plünderer überfallen die abgelegenen Höfe. Treibe sie zurück.
 quest.bounty_weekly_burnt_legion.title = Die Verbrannte Legion
-quest.bounty_weekly_burnt_legion.flavor = Verkohlte Tote marschieren aus den Aschelanden. Zerstreue die Legion ein für alle Mal.
 quest.bounty_weekly_wraiths.title = Schemen-Jagd
 quest.bounty_weekly_wraiths.flavor = Es treiben sich zu viele Schemen herum. Streck genug von ihnen nieder, damit die Leute wieder reisen.
 quest.bounty_weekly_werewolves.title = Unter dem Vollmond
 quest.bounty_weekly_werewolves.flavor = Der Mond ist die ganze Woche voll, und das Rudel läuft wild. Bring sie zur Strecke.
 quest.bounty_weekly_golems.title = Golem-Brecher
-quest.bounty_weekly_golems.flavor = Die Golems in den Ruinen sind auf den Beinen und laufen herum. Hau sie wieder zu Schutt.
 quest.bounty_weekly_train_swords.title = Schwertmeisterschaft
 quest.bounty_weekly_train_swords.flavor = Eine Woche Schwertdrill, jeden einzelnen Tag. Schlag zu, bis dein Arm die Arbeit kennt.
 quest.bounty_weekly_train_defense.title = Halte die Stellung
 quest.bounty_weekly_train_defense.flavor = Verbring die Woche damit, Treffer einzustecken und auf den Beinen zu bleiben. Nimm Verbände mit.
 quest.bounty_weekly_sharks.title = Blutige Gewässer
-quest.bounty_weekly_sharks.flavor = Die Fischer wollen die Hammerhaie weg von den warmen Riffen. Wo sie schwimmen, bleibt nichts, was sich zu fangen lohnt.
 quest.bounty_weekly_leviathan.title = Waljagd
-quest.bounty_weekly_leviathan.flavor = Jemand oben an der Küste will Wal, und sonst rudert keiner so weit hinaus. Such die Buckelwale auf offener See.
 quest.bounty_weekly_sand_skeletons.title = Knochen der Dünen
-quest.bounty_weekly_sand_skeletons.flavor = Vom Sand überwaschene Skelette kratzen überall empor, wo die Wüste die Toten verschlingt. Verbringe die Woche damit, die begrabene Horde aus den Dünen zu räumen.
 quest.bounty_weekly_frost_skeletons.title = Die gefrorene Heerschar
-quest.bounty_weekly_frost_skeletons.flavor = Gefrorene Skelette marschieren von den Gletschern herab. Zerschlag sie, bevor sie die Täler erreichen.
 
 # --- Shop-Storefront-Namen + Beschreibungen (shop.<id>.title / .desc, per Konvention aufgelöst) ---
 shop.general.title = Token-Shop
@@ -187,21 +171,14 @@ shop.featured_boost_excavation.desc = Für kurze Zeit gewinnst du schneller Ausg
 
 # --- Täglich: neues Töten ---
 quest.bounty_scorpion_sweep.title = Skorpion-Säuberung
-quest.bounty_scorpion_sweep.flavor = Skorpione haben sich unter den Dünen eingenistet und die Karawanen wollen sie los. Zertritt den Schwarm.
 quest.bounty_cull_cactee.title = Wandelnde Kaktee
-quest.bounty_cull_cactee.flavor = Die Kaktee haben ihre Wurzeln gezogen und streifen über die Ebene. Fäll sie, bevor sie die Straße erreichen.
 quest.bounty_toad_rumble.title = Krötenkrawall
-quest.bounty_toad_rumble.flavor = Nashornkröten drängen alles vom Wasserloch weg. Schlag die großen nieder.
 quest.bounty_hunt_crocodile.title = Krokodiljagd
-quest.bounty_hunt_crocodile.flavor = Krokodile haben sich in die Furt geschlichen, wo Leute queren. Räum die Ufer, bevor jemand ein Bein verliert.
 quest.bounty_sabertooth_hunt.title = Säbelzahnjagd
-quest.bounty_sabertooth_hunt.flavor = Ein Säbelzahn-Rudel hat den Höhenpfad eingenommen. Halt Abstand und nimm einen Bogen.
 quest.bounty_raptor_cull.title = Raptor-Dezimierung
-quest.bounty_raptor_cull.flavor = Höhlenraptoren jagen im Rudel rund um die Grabung. Dünn sie aus, damit die Bergleute arbeiten können.
 quest.bounty_ghoul_purge.title = Ghul-Säuberung
 quest.bounty_ghoul_purge.flavor = Ghule höhlen den alten Friedhof von unten aus. Leg die Fresser endgültig um.
 quest.bounty_emberwulf_hunt.title = Glutwolf-Jagd
-quest.bounty_emberwulf_hunt.flavor = Glutwölfe setzen die trockenen Kiefern in Brand, wo sie auch laufen. Streck sie nieder, bevor der Grat in Flammen aufgeht.
 
 # --- Täglich: neues Sammeln (abbauen und liefern) ---
 quest.bounty_mine_silver.title = Silberlieferung
@@ -209,13 +186,11 @@ quest.bounty_mine_silver.flavor = Der Münze fehlt Silber und der Prüfer will e
 
 # --- Wöchentlich: neues Töten ---
 quest.bounty_weekly_fen_stalkers.title = Pirscher des Moors
-quest.bounty_weekly_fen_stalkers.flavor = Moorpirscher zerren immer wieder Vieh in den Sumpf. Geh ihnen hinterher.
 quest.bounty_weekly_feran_pack.title = Das Feran-Rudel
 quest.bounty_weekly_feran_pack.flavor = Feran-Scharfzähne haben den Grat besetzt und fallen über jeden her, der ihn überquert. Jag sie.
 quest.bounty_weekly_yeti.title = Yeti der Gipfel
 quest.bounty_weekly_yeti.flavor = Yetis sind von den weißen Gipfeln herabgestiegen und die Pässe sind nicht mehr sicher. Treib sie zurück in den Schnee.
 quest.bounty_weekly_trillodon.title = Der Trillodon
-quest.bounty_weekly_trillodon.flavor = Trillodons zertrampeln den Dschungel zwischen Fluss und Grat. Streck die Kolosse nieder.
 quest.bounty_weekly_spirits.title = Ruhelose Geister
 quest.bounty_weekly_spirits.flavor = An den Elementarkreisen haben sich wieder Geister gesammelt, und Besuch mögen sie nicht. Räum mit ihnen auf.
 quest.bounty_weekly_voidspawn.title = Leerenbrut-Einfall
@@ -232,7 +207,6 @@ quest.bounty_weekly_goblin_duke.flavor = Ein leerenbesessener Grizzly streift du
 quest.bounty_weekly_shadow_knight.title = Gefallene Ritter
 quest.bounty_weekly_shadow_knight.flavor = Skelettritter ziehen noch immer in ihrer alten Rüstung durch die Ruinen, die Schilde oben. Nimm Freunde mit, und etwas Schweres.
 quest.bounty_weekly_broodmother.title = Die Brutmutter
-quest.bounty_weekly_broodmother.flavor = Jeder Scarak in den Dünen schlüpft aus einer einzigen geschwollenen Königin. Finde sie im tiefen Nest und töte sie.
 quest.bounty_weekly_gluttons.title = Vielfraß-Ausdünnung
 quest.bounty_weekly_gluttons.flavor = Die Goblin-Vielfraße haben die Wintervorräte des Lagers aufgefressen. Dünn sie aus, bevor sie sich Nachschlag holen.
 
@@ -291,7 +265,6 @@ quest.bounty_daily_essence.flavor = Den Alchemisten fehlt es an abgefülltem Leb
 quest.bounty_quick_build.title = Schnellbau
 quest.bounty_quick_build.flavor = Vor der nächsten Schicht müssen ein paar Mauern hoch. Pack mit an.
 quest.bounty_quick_bones.title = Schnelle Knochen
-quest.bounty_quick_bones.flavor = Am Waldrand kriechen ständig Skelette herauf. Hau ein paar davon um.
 quest.bounty_quick_ore.title = Schnellgrabung
 quest.bounty_quick_ore.flavor = Die Schmiede wollen Kupfer, und zwar sofort. Bau eine Ader ab.
 quest.bounty_quick_logs.title = Schnellhieb
@@ -301,7 +274,6 @@ quest.bounty_quick_catch.flavor = Gerade genug Fisch, um den Topf voll zu kriege
 quest.bounty_quick_cull.title = Schnelljagd
 quest.bounty_quick_cull.flavor = Schon wieder Ärger an der Strasse. Räum aus, was dort lauert.
 quest.bounty_quick_rot.title = Schnelle Verwesung
-quest.bounty_quick_rot.flavor = Die Untoten sind wieder überall an der Straße. Leg ein paar um, bevor die nächste Patrouille vorbeikommt.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Stammkunde des Marktes
@@ -314,8 +286,5 @@ board.grade.seasonal = Saisonal
 
 # --- Tagestafel: Spukaufträge zu Halloween ---
 quest.bounty_haunt_ghouls.title = Ghulsaison
-quest.bounty_haunt_ghouls.flavor = Die Hollow-Ghule kriechen nur raus, solange die Kürbisse brennen, und sie gehen direkt auf die Straßen los. Schick sie zurück unter die Erde, bevor die Saison vorbei ist.
 quest.bounty_haunt_skeletons.title = Kürbisköpfe
-quest.bounty_haunt_skeletons.flavor = Skelette tragen neuerdings geschnitzte Kürbisse, und sie ziehen jede Nacht über die Felder und grinsen die Bauernhäuser an. Hau ihnen die Köpfe ab und schick die Knochen wieder runter.
 quest.bounty_haunt_souls.title = Wandernde Seelen
-quest.bounty_haunt_souls.flavor = Nach Einbruch der Nacht treiben verlorene Seelen zwischen den Bäumen umher und suchen einen Weg nach Hause. Gib ihnen ihre Ruhe, bevor eine von ihnen jemandem zurück in die Stadt folgt.

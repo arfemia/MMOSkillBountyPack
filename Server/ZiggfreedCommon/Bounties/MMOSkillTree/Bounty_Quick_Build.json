@@ -19,10 +19,11 @@
   "Rewards": {
     "Claim": [
       {
-        "Kind": "Mmo_Xp",
+        "Kind": "Track",
         "Params": {
-          "Skill": "BUILDING",
-          "Amount": 400
+          "Track": "Building",
+          "Price": "Board_Quick",
+          "MaxLevel": 35
         }
       }
     ]

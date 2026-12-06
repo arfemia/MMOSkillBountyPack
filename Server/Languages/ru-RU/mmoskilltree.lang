@@ -7,31 +7,22 @@
 
 # --- Ежедневные: убийство ---
 quest.bounty_swat_bats.title = Прихлопнуть летучих мышей
-quest.bounty_swat_bats.flavor = Из-за летучих мышей в пещерах шахтёры шарахаются от каждой тени. Выгоните их.
 quest.bounty_clear_spiders.title = Расчистить паутину
 quest.bounty_clear_spiders.flavor = Пауки затянули старые тропы. Прорубите путь, пока кто-нибудь не влетел в паутину лицом.
 quest.bounty_slay_zombies.title = Отбраковка зомби
-quest.bounty_slay_zombies.flavor = Неупокоенные мертвецы бродят слишком близко к дороге. Уложите их обратно.
 quest.bounty_cull_skeletons.title = Греметь костями
-quest.bounty_cull_skeletons.flavor = Скелеты выбираются из курганов каждый закат. Отправьте их обратно по частям.
 quest.bounty_hunt_wolves.title = Охота на волков
 quest.bounty_hunt_wolves.flavor = Волки опять повадились к овцам. Выследите стаю.
 quest.bounty_goblin_cleanup.title = Зачистка гоблинов
-quest.bounty_goblin_cleanup.flavor = Гоблины снова грабят повозки с припасами. Очистите логово, и они дважды подумают.
 quest.bounty_cull_scaraks.title = Отбраковка скараков
-quest.bounty_cull_scaraks.flavor = Скараки выползают из дюн. Истребите их, пока они ещё разрозненны.
 quest.bounty_hunt_trork.title = Охота на торков
 quest.bounty_hunt_trork.flavor = Торки всё спускаются из своих лагерей в холмах и грабят дорогу. Поднимитесь и встретьте их.
 quest.bounty_bear_hunt.title = Охота на медведей
-quest.bounty_bear_hunt.flavor = Огромные медведи захватили северную тропу. Это дело только для твёрдой руки.
 quest.bounty_smash_ogres.title = Сокрушить обжор
 quest.bounty_smash_ogres.flavor = Плотники за неделю уже дважды отстраивали частокол. Свалите гоблинов-обжор, которые его ломают.
 quest.bounty_snapdragon_hunt.title = Охота на Snapdragon
-quest.bounty_snapdragon_hunt.flavor = Snapdragon хозяйничают на тропах джунглей, и охотники к ним не подходят. Свалите нескольких и берегитесь укуса.
 quest.bounty_burnt_skeletons.title = Пепел и кости
-quest.bounty_burnt_skeletons.flavor = Обугленные скелеты выходят из пепельных руин, всё ещё тлея. Уложите обугленных мертвецов.
 quest.bounty_boar_hunt.title = Охота на кабана
-quest.bounty_boar_hunt.flavor = Дикие кабаны вытаптывают посевы и калечат всех, кто подойдет слишком близко. Проредите их перед урожаем.
 
 # --- Ежедневные: сбор ---
 quest.bounty_mine_stone.title = Работа в каменоломне
@@ -71,31 +62,24 @@ quest.bounty_weekly_slay_zombies.flavor = Целая неделя неупоко
 quest.bounty_weekly_hunt_trork.title = Военный отряд торков
 quest.bounty_weekly_hunt_trork.flavor = Целый военный отряд разбил лагерь. Истощайте его в течение недели.
 quest.bounty_weekly_goblin_purge.title = Чистка гоблинов
-quest.bounty_weekly_goblin_purge.flavor = Логово плодится без конца. Чтобы его проредить, нужна вся неделя.
 quest.bounty_weekly_mine_adamantite.title = Квота на адамантит
 quest.bounty_weekly_mine_adamantite.flavor = Недельный контракт для глубинных кузниц. Выполните квоту.
 quest.bounty_weekly_outlander.title = Награда за чужеземцев
 quest.bounty_weekly_outlander.flavor = Налётчики-чужеземцы грабят дальние фермы. Отбросьте их назад.
 quest.bounty_weekly_burnt_legion.title = Сожжённый легион
-quest.bounty_weekly_burnt_legion.flavor = Обугленные мертвецы маршируют из пепельных земель. Рассейте легион навсегда.
 quest.bounty_weekly_wraiths.title = Охота на призраков
 quest.bounty_weekly_wraiths.flavor = Призраков развелось слишком много. Упокойте столько, чтобы люди снова решались выходить в дорогу.
 quest.bounty_weekly_werewolves.title = Под полной луной
 quest.bounty_weekly_werewolves.flavor = Луна полна всю неделю, и стая беснуется. Выследите их.
 quest.bounty_weekly_golems.title = Сокрушитель големов
-quest.bounty_weekly_golems.flavor = Големы в руинах поднялись и ходят. Разбейте их обратно в щебень.
 quest.bounty_weekly_train_swords.title = Мастерство меча
 quest.bounty_weekly_train_swords.flavor = Неделя упражнений с мечом, каждый день без пропусков. Бейте, пока рука не запомнит работу.
 quest.bounty_weekly_train_defense.title = Держать строй
 quest.bounty_weekly_train_defense.flavor = Проведите неделю, принимая удары и оставаясь на ногах. Захватите бинты.
 quest.bounty_weekly_sharks.title = Окровавленные воды
-quest.bounty_weekly_sharks.flavor = Рыбаки хотят избавить тёплые рифы от акул-молотов. Там, где они плавают, ничего стоящего не поймать.
 quest.bounty_weekly_leviathan.title = Охота на китов
-quest.bounty_weekly_leviathan.flavor = Кому-то дальше по побережью нужен кит, а так далеко больше никто не выгребет. Найдите горбачей в открытом море.
 quest.bounty_weekly_sand_skeletons.title = Кости дюн
-quest.bounty_weekly_sand_skeletons.flavor = Покрытые песком скелеты выбираются везде, где пустыня поглотила мертвецов. Потратьте неделю на очистку захороненного воинства.
 quest.bounty_weekly_frost_skeletons.title = Ледяное воинство
-quest.bounty_weekly_frost_skeletons.flavor = С ледников спускаются промёрзшие скелеты. Разбейте их, пока они не дошли до долин.
 
 # --- Названия и описания витрины магазина (shop.<id>.title / .desc, разрешаются по соглашению) ---
 shop.general.title = Магазин токенов
@@ -187,21 +171,14 @@ shop.featured_boost_excavation.desc = Опыт навыка «Раскопки»
 
 # --- Ежедневные: новое убийство ---
 quest.bounty_scorpion_sweep.title = Зачистка скорпионов
-quest.bounty_scorpion_sweep.flavor = Скорпионы устроили гнездо под дюнами, и караваны хотят от них избавиться. Раздавите рой.
 quest.bounty_cull_cactee.title = Ходячие кактеи
-quest.bounty_cull_cactee.flavor = Кактеи вырвали корни и бродят по равнине. Срубите их, пока они не вышли на дорогу.
 quest.bounty_toad_rumble.title = Жабья потасовка
-quest.bounty_toad_rumble.flavor = Жабы-носороги сгоняют всех от водопоя. Уложите крупных.
 quest.bounty_hunt_crocodile.title = Охота на крокодилов
-quest.bounty_hunt_crocodile.flavor = Крокодилы пробрались к броду, где переправляются люди. Очистите берега, пока кто-нибудь не лишился ноги.
 quest.bounty_sabertooth_hunt.title = Охота на саблезубов
-quest.bounty_sabertooth_hunt.flavor = Прайд саблезубов занял горную тропу. Держитесь на расстоянии и берите лук.
 quest.bounty_raptor_cull.title = Отбраковка рапторов
-quest.bounty_raptor_cull.flavor = Пещерные рапторы охотятся стаей у раскопа. Проредите их, чтобы шахтёры могли работать.
 quest.bounty_ghoul_purge.title = Чистка упырей
 quest.bounty_ghoul_purge.flavor = Упыри выгрызают старое кладбище изнутри. Покончите с пожирателями раз и навсегда.
 quest.bounty_emberwulf_hunt.title = Охота на угольных волков
-quest.bounty_emberwulf_hunt.flavor = Угольные волки поджигают сухие сосны везде, где пробегают. Свалите их, пока хребет не вспыхнул.
 
 # --- Ежедневные: новый сбор (добудь и сдай) ---
 quest.bounty_mine_silver.title = Поставка серебра
@@ -209,13 +186,11 @@ quest.bounty_mine_silver.flavor = Монетному двору не хвата�
 
 # --- Еженедельные: новое убийство ---
 quest.bounty_weekly_fen_stalkers.title = Болотные охотники
-quest.bounty_weekly_fen_stalkers.flavor = Болотные охотники всё таскают скот в трясину. Идите за ними.
 quest.bounty_weekly_feran_pack.title = Стая феранов
 quest.bounty_weekly_feran_pack.flavor = Остроклыкие фераны заняли хребет и бросаются на всякого, кто его переходит. Выследите их.
 quest.bounty_weekly_yeti.title = Йети вершин
 quest.bounty_weekly_yeti.flavor = Йети спустились с белых вершин, и перевалы больше не безопасны. Загоните их обратно в снега.
 quest.bounty_weekly_trillodon.title = Триллодон
-quest.bounty_weekly_trillodon.flavor = Триллодоны топчут джунгли между рекой и хребтом. Свалите громадин.
 quest.bounty_weekly_spirits.title = Неупокоенные духи
 quest.bounty_weekly_spirits.flavor = Духи снова собрались у стихийных кругов, а гостей они не любят. Разгоните их.
 quest.bounty_weekly_voidspawn.title = Вторжение из Пустоты
@@ -232,7 +207,6 @@ quest.bounty_weekly_goblin_duke.flavor = В Гаснущих Низинах бр
 quest.bounty_weekly_shadow_knight.title = Павшие рыцари
 quest.bounty_weekly_shadow_knight.flavor = Рыцари-скелеты всё ещё бродят по руинам в старых доспехах, подняв щиты. Возьмите друзей и что-нибудь потяжелее.
 quest.bounty_weekly_broodmother.title = Матка выводка
-quest.bounty_weekly_broodmother.flavor = Каждый скарак в дюнах вылупляется из одной разбухшей королевы. Найдите её в глубоком гнезде и убейте.
 quest.bounty_weekly_gluttons.title = Прореживание обжор
 quest.bounty_weekly_gluttons.flavor = Гоблины-обжоры подъели зимние запасы лагеря. Проредите их, пока они не вернулись за добавкой.
 
@@ -291,7 +265,6 @@ quest.bounty_daily_essence.flavor = Алхимикам не хватает бу�
 quest.bounty_quick_build.title = Быстрая стройка
 quest.bounty_quick_build.flavor = Нужно поднять несколько стен до следующей смены. Подсобите.
 quest.bounty_quick_bones.title = Быстрые кости
-quest.bounty_quick_bones.flavor = Скелеты всё лезут у кромки леса. Уложите парочку.
 quest.bounty_quick_ore.title = Быстрая копка
 quest.bounty_quick_ore.flavor = Кузнецам нужна медь, и нужна прямо сейчас. Поработайте на жиле.
 quest.bounty_quick_logs.title = Быстрая рубка
@@ -301,7 +274,6 @@ quest.bounty_quick_catch.flavor = Ровно столько рыбы, чтобы
 quest.bounty_quick_cull.title = Быстрая зачистка
 quest.bounty_quick_cull.flavor = Снова неприятности у дороги. Уберите всё, что там притаилось.
 quest.bounty_quick_rot.title = Быстрая гниль
-quest.bounty_quick_rot.flavor = Ходячие мертвецы снова облепили дорогу. Уложите парочку, пока не подошел патруль.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Завсегдатай рынка
@@ -314,8 +286,5 @@ board.grade.seasonal = Сезонный
 
 # --- Ежедневная доска: контракты Кануна Всех Святых на нечисть ---
 quest.bounty_haunt_ghouls.title = Сезон упырей
-quest.bounty_haunt_ghouls.flavor = Полые упыри вылезают, только пока горят тыквы, и сразу идут к дорогам. Уложите их обратно в землю, пока сезон не сменился.
 quest.bounty_haunt_skeletons.title = Тыквенные головы
-quest.bounty_haunt_skeletons.flavor = Скелеты взяли моду носить резные тыквы и каждую ночь бродят по полям, скалясь на фермерские дома. Сбейте им головы и отправьте кости обратно под землю.
 quest.bounty_haunt_souls.title = Блуждающие души
-quest.bounty_haunt_souls.flavor = С наступлением ночи заблудшие души бродят между деревьями в поисках дороги домой. Даруйте им покой, пока одна из них не увязалась за кем-нибудь в город.

@@ -2,7 +2,8 @@
   "Parent": "Bounty_Kill",
   "Text": {
     "TitleKey": "quest.bounty_hunt_crocodile.title",
-    "FlavorKey": "quest.bounty_hunt_crocodile.flavor"
+    "FlavorKey": "quest.bounty_hunt_crocodile.flavor_where",
+    "TextArgs": { "Flavor": [ "@found:Crocodile" ] }
   },
   "Boards": [
     {
@@ -27,11 +28,11 @@
         }
       },
       {
-        "Kind": "Mmo_Lamp",
+        "Kind": "Track_Lamp",
         "Params": {
-          "Amount": 1200,
-          "Picks": 1,
-          "Skills": "COMBAT"
+          "Price": "Board",
+          "MaxLevel": 60,
+          "Category": "Combat,Magic"
         }
       }
     ]
