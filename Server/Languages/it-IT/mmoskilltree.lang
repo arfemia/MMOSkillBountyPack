@@ -7,22 +7,31 @@
 
 # --- Giornaliere: uccidi ---
 quest.bounty_swat_bats.title = Scaccia i Pipistrelli
+quest.bounty_swat_bats.flavor_where = I pipistrelli di {0} fanno sobbalzare i minatori a ogni ombra. Eliminali.
 quest.bounty_clear_spiders.title = Libera i Sentieri
 quest.bounty_clear_spiders.flavor = I ragni hanno sigillato i vecchi sentieri con le ragnatele. Apri un varco prima che qualcuno ci finisca dentro a faccia avanti.
 quest.bounty_slay_zombies.title = Falciata di Zombie
+quest.bounty_slay_zombies.flavor_where = I morti senza pace vagano in {0}. Rimettili a terra.
 quest.bounty_cull_skeletons.title = Fai Tremare le Ossa
+quest.bounty_cull_skeletons.flavor_where = Gli scheletri risalgono a fatica in {0}. Rimandali giù a pezzi.
 quest.bounty_hunt_wolves.title = Caccia ai Lupi
 quest.bounty_hunt_wolves.flavor = I lupi hanno di nuovo attaccato le pecore. Dai la caccia al branco.
 quest.bounty_goblin_cleanup.title = Pulizia dei Goblin
+quest.bounty_goblin_cleanup.flavor_where = I goblin assaltano di nuovo i carri dei rifornimenti. Ripulisci {0} e ci penseranno due volte.
 quest.bounty_cull_scaraks.title = Falciata di Scarak
+quest.bounty_cull_scaraks.flavor_where = Gli Scarak ribollono in {0}. Abbattili finché sono ancora sparpagliati.
 quest.bounty_hunt_trork.title = Caccia ai Trork
 quest.bounty_hunt_trork.flavor = I Trork continuano a scendere dai loro accampamenti sulle colline per razziare la strada. Sali ad affrontarli.
 quest.bounty_bear_hunt.title = Caccia all'Orso
+quest.bounty_bear_hunt.flavor_where = Grandi orsi si sono presi {0}. Questa è roba solo per mani ferme.
 quest.bounty_smash_ogres.title = Sfracella gli Ingordi
 quest.bounty_smash_ogres.flavor = I carpentieri hanno ricostruito la palizzata due volte questa settimana. Abbatti i Goblin Ingordi che la buttano giù.
 quest.bounty_snapdragon_hunt.title = Caccia alla Snapdragon
+quest.bounty_snapdragon_hunt.flavor_where = Gli Snapdragon hanno {0} tutta per sé, e i cacciatori non si avvicinano. Abbattine qualcuno, e attenzione al morso.
 quest.bounty_burnt_skeletons.title = Cenere e Ossa
+quest.bounty_burnt_skeletons.flavor_where = Scheletri carbonizzati escono da {0}, ancora fumanti. Rimetti a riposo i morti bruciati.
 quest.bounty_boar_hunt.title = Caccia ai Cinghiali
+quest.bounty_boar_hunt.flavor_where = Cinghiali selvatici sono liberi in {0} e incornano chiunque si avvicini troppo. Dirada il branco prima del raccolto.
 
 # --- Giornaliere: raccogli ---
 quest.bounty_mine_stone.title = Lavoro in Cava
@@ -62,24 +71,31 @@ quest.bounty_weekly_slay_zombies.flavor = Un'intera settimana di morti senza pac
 quest.bounty_weekly_hunt_trork.title = Banda da Guerra Trork
 quest.bounty_weekly_hunt_trork.flavor = Un'intera banda da guerra si e' accampata. Assottigliala nel corso della settimana.
 quest.bounty_weekly_goblin_purge.title = Purga dei Goblin
+quest.bounty_weekly_goblin_purge.flavor_where = I goblin continuano a moltiplicarsi in {0}. Diradarli richiede l'intera settimana.
 quest.bounty_weekly_mine_adamantite.title = Quota d'Adamantio
 quest.bounty_weekly_mine_adamantite.flavor = Un contratto di una settimana per le fucine profonde. Raggiungi la quota.
-quest.bounty_weekly_outlander.title = Taglia sugli Outlander
-quest.bounty_weekly_outlander.flavor = Predoni Outlander continuano ad assalire le fattorie isolate. Respingili.
+quest.bounty_weekly_outlander.title = Taglia sui Forestieri
+quest.bounty_weekly_outlander.flavor = Predoni Forestieri continuano ad assalire le fattorie isolate. Respingili.
 quest.bounty_weekly_burnt_legion.title = La Legione Bruciata
+quest.bounty_weekly_burnt_legion.flavor_where = I morti carbonizzati marciano fuori da {0}. Disperdi la legione una volta per tutte.
 quest.bounty_weekly_wraiths.title = Caccia agli Spettri
 quest.bounty_weekly_wraiths.flavor = In giro ci sono troppi spettri. Abbattine abbastanza perché la gente torni a viaggiare.
 quest.bounty_weekly_werewolves.title = Sotto la Luna Piena
 quest.bounty_weekly_werewolves.flavor = La luna è piena tutta la settimana e il branco corre senza freni. Dagli la caccia.
 quest.bounty_weekly_golems.title = Frantumatore di Golem
+quest.bounty_weekly_golems.flavor_where = I golem di {0} si sono alzati e camminano. Riducili di nuovo in macerie.
 quest.bounty_weekly_train_swords.title = Maestria con la Spada
 quest.bounty_weekly_train_swords.flavor = Una settimana di esercizi con la spada, tutti i giorni. Colpisci finché il braccio non impara il mestiere.
 quest.bounty_weekly_train_defense.title = Tieni la Posizione
 quest.bounty_weekly_train_defense.flavor = Passa la settimana a incassare colpi e a restare in piedi. Porta delle bende.
 quest.bounty_weekly_sharks.title = Acque Insanguinate
+quest.bounty_weekly_sharks.flavor_where = I pescatori vogliono via gli squali martello da {0}. Dove nuotano loro, non resta nulla che valga la pena pescare.
 quest.bounty_weekly_leviathan.title = Caccia alla Balena
+quest.bounty_weekly_leviathan.flavor_where = Qualcuno lungo la costa vuole carne di balena, e nessun altro rema così lontano. Trova le megattere in {0}.
 quest.bounty_weekly_sand_skeletons.title = Ossa delle Dune
+quest.bounty_weekly_sand_skeletons.flavor_where = Scheletri battuti dalla sabbia emergono graffiando dalle dune di {0}. Passa la settimana a ripulire l'orda sepolta.
 quest.bounty_weekly_frost_skeletons.title = L'Armata Gelata
+quest.bounty_weekly_frost_skeletons.flavor_where = Scheletri congelati marciano fuori da {0}. Spezzali prima che raggiungano le valli.
 
 # --- Nomi e descrizioni del negozio (shop.<id>.title / .desc, risolti per convenzione) ---
 shop.general.title = Negozio Gettoni
@@ -113,14 +129,16 @@ shop.featured_boost_combat.title = Vantaggio del Guerriero
 shop.featured_boost_combat.desc = L'esperienza di Spade arriva più in fretta per un breve periodo.
 shop.featured_boost_woodcutting.title = Frenesia del Boscaiolo
 shop.featured_boost_woodcutting.desc = L'esperienza di Woodcutting arriva più in fretta per un breve periodo.
-shop.xp_all_skills.title = Pacchetto XP Tutte le Abilita'
-shop.xp_all_skills.desc = Un po' di esperienza in tutte le abilità insieme.
+shop.xp_all_skills.title = Pacchetto Lampade dell'Allenamento
+shop.xp_all_skills.desc = Una Lampada dell'Allenamento che mette esperienza nelle abilità che scegli.
 shop.boost_essence_surge.title = Ondata d'Essenza
 shop.boost_essence_surge.desc = Ogni abilità impara più in fretta per un breve periodo.
 shop.cache_iron_bars.title = Riserva del Fabbro
 shop.cache_iron_bars.desc = Barre di ferro dalla riserva della gilda.
 shop.featured_cache_enchanter.title = Pacco dell'Incantatore
 shop.featured_cache_enchanter.desc = Frammenti di cristallo viola e blu, imballati nella paglia.
+shop.convert_mastery_point.title = Infusione di Essenza
+shop.convert_mastery_point.desc = Essenze di un elemento, scelte a caso.
 
 # --- Pacchetti XP generati: una riga per taglia, l'abilità riempie {0} ---
 shop.xp_packet.lesser.title = {0}: Lezione
@@ -171,14 +189,21 @@ shop.featured_boost_excavation.desc = L'esperienza di Excavation arriva più in 
 
 # --- Giornaliere: nuova uccisione ---
 quest.bounty_scorpion_sweep.title = Spazzata di Scorpioni
+quest.bounty_scorpion_sweep.flavor_where = Gli scorpioni hanno fatto il nido in {0}. Le carovane li vogliono fuori: spazza via lo sciame.
 quest.bounty_cull_cactee.title = Cactee Ambulanti
+quest.bounty_cull_cactee.flavor_where = I cactee hanno tirato su le radici e hanno cominciato a vagare per {0}. Abbattili prima che arrivino alla strada.
 quest.bounty_toad_rumble.title = Rissa di Rospi
+quest.bounty_toad_rumble.flavor_where = I rospi rinoceronte spingono ogni cosa in {0}. Stendi i più grossi.
 quest.bounty_hunt_crocodile.title = Caccia al Coccodrillo
+quest.bounty_hunt_crocodile.flavor_where = I coccodrilli cacciano in {0}, dove la gente attraversa. Ripulisci le rive prima che qualcuno perda una gamba.
 quest.bounty_sabertooth_hunt.title = Caccia allo Smilodonte
+quest.bounty_sabertooth_hunt.flavor_where = Un branco di denti a sciabola ha preso {0}. Stai a distanza e usa un arco.
 quest.bounty_raptor_cull.title = Abbattimento di Raptor
+quest.bounty_raptor_cull.flavor_where = I raptor delle caverne cacciano in branco per {0}. Diradali, così i minatori possono lavorare.
 quest.bounty_ghoul_purge.title = Purga dei Ghoul
 quest.bounty_ghoul_purge.flavor = I ghoul svuotano il vecchio cimitero dal basso. Stendi i divoratori una volta per tutte.
 quest.bounty_emberwulf_hunt.title = Caccia al Lupo di Brace
+quest.bounty_emberwulf_hunt.flavor_where = Gli Emberwulf corrono per {0} e danno fuoco a tutto. Abbattili prima che l'incendio si allarghi.
 
 # --- Giornaliere: nuova raccolta (estrai e consegna) ---
 quest.bounty_mine_silver.title = Carico d'Argento
@@ -186,11 +211,13 @@ quest.bounty_mine_silver.flavor = Alla zecca manca l'argento e il saggiatore ne 
 
 # --- Settimanali: nuova uccisione ---
 quest.bounty_weekly_fen_stalkers.title = Predatori della Palude
+quest.bounty_weekly_fen_stalkers.flavor_where = Gli stalker delle paludi si aggirano in {0} e continuano a trascinare via il bestiame. Va' a prenderli.
 quest.bounty_weekly_feran_pack.title = Il Branco Feran
 quest.bounty_weekly_feran_pack.flavor = I Feran dai denti aguzzi si sono presi il crinale e assalgono chiunque lo attraversi. Dagli la caccia.
 quest.bounty_weekly_yeti.title = Yeti delle Vette
 quest.bounty_weekly_yeti.flavor = Gli yeti sono scesi dalle vette bianche e i valichi non sono piu' sicuri. Ricacciali nella neve.
 quest.bounty_weekly_trillodon.title = Il Trillodon
+quest.bounty_weekly_trillodon.flavor_where = I Trillodon calpestano {0}. Abbatti quelle bestie.
 quest.bounty_weekly_spirits.title = Spiriti Inquieti
 quest.bounty_weekly_spirits.flavor = Gli spiriti si sono di nuovo radunati ai circoli elementali, e non amano le visite. Scacciali.
 quest.bounty_weekly_voidspawn.title = Incursione del Vuoto
@@ -207,6 +234,7 @@ quest.bounty_weekly_goblin_duke.flavor = Un Grizzly Divorato dal Vuoto è in lib
 quest.bounty_weekly_shadow_knight.title = Cavalieri Caduti
 quest.bounty_weekly_shadow_knight.flavor = I cavalieri scheletro percorrono ancora le rovine nelle loro vecchie armature, scudi alzati. Porta degli amici, e qualcosa di pesante.
 quest.bounty_weekly_broodmother.title = La Madre della Covata
+quest.bounty_weekly_broodmother.flavor_where = Ogni Scarak di {0} nasce da un'unica regina gonfia. Trovala nel nido profondo e uccidila.
 quest.bounty_weekly_gluttons.title = Sfoltimento degli Ingordi
 quest.bounty_weekly_gluttons.flavor = I Goblin Ingordi hanno divorato le scorte invernali del campo. Sfoltiscili prima che tornino a chiedere il bis.
 
@@ -234,7 +262,7 @@ objective.text.bounty.trorks = Sconfiggi {0} Trork
 objective.text.bounty.wolves = Sconfiggi {0} Lupi
 objective.text.bounty.golems = Sconfiggi {0} Golem
 objective.text.bounty.spirits = Sconfiggi {0} Spiriti
-objective.text.bounty.outlanders = Sconfiggi {0} Outlander
+objective.text.bounty.outlanders = Sconfiggi {0} Forestieri
 objective.text.bounty.whales = Caccia {0} Megattere
 objective.text.bounty.sharks = Caccia {0} Squali Martello
 objective.text.bounty.crops = Raccogli {0} colture
@@ -265,6 +293,7 @@ quest.bounty_daily_essence.flavor = Gli alchimisti sono a corto di vita imbottig
 quest.bounty_quick_build.title = Costruzione Rapida
 quest.bounty_quick_build.flavor = Bisogna alzare qualche muro prima del prossimo turno. Dai una mano.
 quest.bounty_quick_bones.title = Ossa Rapide
+quest.bounty_quick_bones.flavor_where = Gli scheletri continuano a risalire in {0}. Abbattine qualcuno.
 quest.bounty_quick_ore.title = Scavo Rapido
 quest.bounty_quick_ore.flavor = I fabbri vogliono rame, e lo vogliono subito. Lavora una vena.
 quest.bounty_quick_logs.title = Taglio Rapido
@@ -274,6 +303,7 @@ quest.bounty_quick_catch.flavor = Giusto il pesce necessario per completare la p
 quest.bounty_quick_cull.title = Abbattimento Rapido
 quest.bounty_quick_cull.flavor = Di nuovo guai vicino alla strada. Elimina tutto ciò che si nasconde in agguato.
 quest.bounty_quick_rot.title = Marciume Rapido
+quest.bounty_quick_rot.flavor_where = I morti barcollanti sono di nuovo fitti in {0}. Abbattine qualcuno prima che passi la prossima pattuglia.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Cliente del Mercato
@@ -286,5 +316,8 @@ board.grade.seasonal = Stagionale
 
 # --- Bacheca giornaliera: contratti infestati della Vigilia di Ognissanti ---
 quest.bounty_haunt_ghouls.title = Stagione dei Ghoul
+quest.bounty_haunt_ghouls.flavor_where = I ghoul Vuoti escono strisciando solo finché le zucche sono accese, e salgono in {0}. Rimettili sottoterra prima che la stagione cambi.
 quest.bounty_haunt_skeletons.title = Teste di Zucca
+quest.bounty_haunt_skeletons.flavor_where = Gli scheletri hanno preso a indossare zucche intagliate e camminano per {0}{1}, sogghignando alle fattorie. Staccagli le teste e rimanda le ossa giù.
 quest.bounty_haunt_souls.title = Anime Erranti
+quest.bounty_haunt_souls.flavor_where = Anime perse vagano per {0}{1}, in cerca della via di casa. Dai loro riposo prima che una di loro segua qualcuno fino in città.

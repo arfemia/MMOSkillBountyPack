@@ -7,22 +7,31 @@
 
 # --- Günlük: öldürme ---
 quest.bounty_swat_bats.title = Yarasaları Ez
+quest.bounty_swat_bats.flavor_where = {0} bölgesindeki yarasalar madencileri her gölgede ürpertiyor. Hepsini temizle.
 quest.bounty_clear_spiders.title = Ağları Temizle
 quest.bounty_clear_spiders.flavor = Örümcekler eski yolları örerek kapadı. Biri yüzü önde içine yürümeden önce bir geçit aç.
 quest.bounty_slay_zombies.title = Zombi İtlafı
+quest.bounty_slay_zombies.flavor_where = Huzursuz ölüler {0} bölgesinde geziyor. Onları yeniden yere yatır.
 quest.bounty_cull_skeletons.title = Kemikleri Şıngırdat
+quest.bounty_cull_skeletons.flavor_where = İskeletler {0} bölgesinde yerden çıkıyor. Parça parça geri gönder.
 quest.bounty_hunt_wolves.title = Kurt Avı
 quest.bounty_hunt_wolves.flavor = Kurtlar yine koyunlara dadandı. Kurt sürüsünü avla.
 quest.bounty_goblin_cleanup.title = Goblin Temizliği
+quest.bounty_goblin_cleanup.flavor_where = Goblinler yine erzak arabalarına saldırıyor. Onları {0} bölgesinden temizle, bir daha düşünürler.
 quest.bounty_cull_scaraks.title = Scarak İtlafı
+quest.bounty_cull_scaraks.flavor_where = Scaraklar {0} bölgesinde kaynıyor. Dağınıkken azalt onları.
 quest.bounty_hunt_trork.title = Trork Avı
 quest.bounty_hunt_trork.flavor = Trorklar tepedeki kamplarından inip yolu basmaya devam ediyor. Yukarı çık ve onları karşıla.
 quest.bounty_bear_hunt.title = Ayı Avı
+quest.bounty_bear_hunt.flavor_where = Koca ayılar {0} bölgesini sahiplenmiş. Bu iş sadece sağlam eller için.
 quest.bounty_smash_ogres.title = Oburları Ez
 quest.bounty_smash_ogres.flavor = Marangozlar bu hafta palisadı iki kez yeniden yaptı. Onu yıkıp duran Goblin Oburları indir.
 quest.bounty_snapdragon_hunt.title = Snapdragon Avı
+quest.bounty_snapdragon_hunt.flavor_where = {0} bölgesi Aslanağızlarına kalmış, avcılar yanlarına yaklaşmıyor. Birkaçını indir, ısırığına dikkat et.
 quest.bounty_burnt_skeletons.title = Kül ve Kemik
+quest.bounty_burnt_skeletons.flavor_where = Kömürleşmiş iskeletler {0} bölgesinden hâlâ için için yanarak çıkıyor. Yanmış ölüleri yeniden dinlendir.
 quest.bounty_boar_hunt.title = Yaban Domuzu Avı
+quest.bounty_boar_hunt.flavor_where = Yaban domuzları {0} bölgesinde başıboş, fazla yaklaşanı deliyor. Hasattan önce sürüyü seyrelt.
 
 # --- Günlük: toplama ---
 quest.bounty_mine_stone.title = Taş Ocağı İşi
@@ -62,24 +71,31 @@ quest.bounty_weekly_slay_zombies.flavor = Bir haftalık huzursuz ölü. Mezarlar
 quest.bounty_weekly_hunt_trork.title = Trork Savaş Takımı
 quest.bounty_weekly_hunt_trork.flavor = Tam bir savaş takımı kamp kurdu. Hafta boyunca onu yontup azalt.
 quest.bounty_weekly_goblin_purge.title = Goblin Tasfiyesi
+quest.bounty_weekly_goblin_purge.flavor_where = Goblinler {0} bölgesinde üremeye devam ediyor. Onları azaltmak koca bir hafta sürer.
 quest.bounty_weekly_mine_adamantite.title = Adamantit Kotası
 quest.bounty_weekly_mine_adamantite.flavor = Derin ocaklar için bir haftalık sözleşme. Kotayı doldur.
-quest.bounty_weekly_outlander.title = Outlander Ödülü
-quest.bounty_weekly_outlander.flavor = Outlander akıncıları uzaktaki çiftliklere saldırıp duruyor. Onları geri püskürt.
+quest.bounty_weekly_outlander.title = Dış Diyarlı Ödülü
+quest.bounty_weekly_outlander.flavor = Dış Diyarlı akıncıları uzaktaki çiftliklere saldırıp duruyor. Onları geri püskürt.
 quest.bounty_weekly_burnt_legion.title = Yanık Lejyon
+quest.bounty_weekly_burnt_legion.flavor_where = Kömürleşmiş ölüler {0} bölgesinden yürüyor. Lejyonu bir daha toplanmamacasına dağıt.
 quest.bounty_weekly_wraiths.title = Hayalet Avı
 quest.bounty_weekly_wraiths.flavor = Ortalıkta çok fazla hayalet var. İnsanlar yeniden yola çıkabilsin diye yeterince yok et.
 quest.bounty_weekly_werewolves.title = Dolunay Altında
 quest.bounty_weekly_werewolves.flavor = Ay hafta boyunca dolunay ve sürü çılgına dönmüş durumda. Onları avla.
 quest.bounty_weekly_golems.title = Golem Kırıcı
+quest.bounty_weekly_golems.flavor_where = {0} bölgesindeki golemler ayağa kalkıp yürüyor. Onları yeniden moloza çevir.
 quest.bounty_weekly_train_swords.title = Kılıç Ustalığı
 quest.bounty_weekly_train_swords.flavor = Bir hafta boyunca, her gün kılıç talimi. Kolun işi ezberleyene kadar vur.
 quest.bounty_weekly_train_defense.title = Hattı Tut
 quest.bounty_weekly_train_defense.flavor = Haftayı darbe alarak ve ayakta kalarak geçir. Yanına sargı bezi al.
 quest.bounty_weekly_sharks.title = Kanlı Sular
+quest.bounty_weekly_sharks.flavor_where = Balıkçılar çekiç başlı köpekbalıklarının {0} bölgesinden gitmesini istiyor. Onlar yüzdüğü yerde avlanacak bir şey kalmıyor.
 quest.bounty_weekly_leviathan.title = Balina Avı
+quest.bounty_weekly_leviathan.flavor_where = Kıyıda biri balina istiyor, o kadar uzağa kürek çekecek başka kimse yok. {0} bölgesindeki kambur balinaları bul.
 quest.bounty_weekly_sand_skeletons.title = Kumların Kemikleri
+quest.bounty_weekly_sand_skeletons.flavor_where = Kumla yıkanmış iskeletler {0} bölgesinde kumdan çıkıyor. Haftayı gömülü orduyu temizleyerek geçir.
 quest.bounty_weekly_frost_skeletons.title = Donmuş Ordu
+quest.bounty_weekly_frost_skeletons.flavor_where = Donmuş iskeletler {0} bölgesinden yürüyor. Vadilere varmadan onları parçala.
 
 # --- Mağaza vitrin adları + açıklamaları (shop.<id>.title / .desc, kurala göre çözülür) ---
 shop.general.title = Jeton Mağazası
@@ -113,14 +129,16 @@ shop.featured_boost_combat.title = Savaşçının Keskinliği
 shop.featured_boost_combat.desc = Kısa bir süre Kılıçlar deneyimi daha hızlı gelir.
 shop.featured_boost_woodcutting.title = Oduncunun Çılgınlığı
 shop.featured_boost_woodcutting.desc = Kısa bir süre Odunculuk deneyimi daha hızlı gelir.
-shop.xp_all_skills.title = Tüm Yetenek XP Paketi
-shop.xp_all_skills.desc = Aynı anda her yetenekte biraz deneyim.
+shop.xp_all_skills.title = Alıştırma Lambası Paketi
+shop.xp_all_skills.desc = Seçtiğin yeteneklere deneyim işleyen bir Alıştırma Lambası.
 shop.boost_essence_surge.title = Öz Dalgası
 shop.boost_essence_surge.desc = Kısa bir süre her yetenek daha hızlı öğrenir.
 shop.cache_iron_bars.title = Demircinin Rezervi
 shop.cache_iron_bars.desc = Lonca rezervinden demir külçeleri.
 shop.featured_cache_enchanter.title = Büyücünün Paketi
 shop.featured_cache_enchanter.desc = Mor ve mavi kristal kırıkları, samana sarılmış.
+shop.convert_mastery_point.title = Öz Aşılama
+shop.convert_mastery_point.desc = Rastgele seçilen tek bir elementin özleri.
 
 # --- Üretilen XP paketleri: her boy için tek satır, yetenek {0} yerine geçer ---
 shop.xp_packet.lesser.title = {0}: Ders
@@ -171,14 +189,21 @@ shop.featured_boost_excavation.desc = Kısa bir süre Kazı deneyimi daha hızl�
 
 # --- Günlük: yeni öldürme ---
 quest.bounty_scorpion_sweep.title = Akrep Süpürmesi
+quest.bounty_scorpion_sweep.flavor_where = Akrepler {0} bölgesine yuva yapmış. Kervanlar gitmelerini istiyor, sürüyü ez.
 quest.bounty_cull_cactee.title = Yürüyen Kakteeler
+quest.bounty_cull_cactee.flavor_where = Kaktüsler köklerini söküp {0} bölgesinde dolaşmaya başladı. Yola varmadan hepsini doğra.
 quest.bounty_toad_rumble.title = Kurbağa Kavgası
+quest.bounty_toad_rumble.flavor_where = Gergedan kurbağaları {0} bölgesinde her şeyi itip kakıyor. Büyüklerini yere ser.
 quest.bounty_hunt_crocodile.title = Timsah Avı
+quest.bounty_hunt_crocodile.flavor_where = Timsahlar {0} bölgesinde, insanların geçtiği yerde avlanıyor. Biri bacağını kaybetmeden kıyıları temizle.
 quest.bounty_sabertooth_hunt.title = Kılıç Dişli Avı
+quest.bounty_sabertooth_hunt.flavor_where = Bir kılıçdişli sürüsü {0} bölgesini ele geçirdi. Mesafeni koru ve yay kullan.
 quest.bounty_raptor_cull.title = Raptor İtlafı
+quest.bounty_raptor_cull.flavor_where = Mağara yırtıcıları {0} boyunca sürüler halinde avlanıyor. Madenciler çalışabilsin diye azalt onları.
 quest.bounty_ghoul_purge.title = Hortlak Tasfiyesi
 quest.bounty_ghoul_purge.flavor = Hortlaklar eski mezarlığı alttan oyuyor. Leş yiyicileri temelli yere ser.
 quest.bounty_emberwulf_hunt.title = Köz Kurdu Avı
+quest.bounty_emberwulf_hunt.flavor_where = Köz kurtları {0} bölgesinde koşup her şeyi tutuşturuyor. Yangın yayılmadan indir onları.
 
 # --- Günlük: yeni toplama (kaz ve teslim et) ---
 quest.bounty_mine_silver.title = Gümüş Sevkiyatı
@@ -186,11 +211,13 @@ quest.bounty_mine_silver.flavor = Darphanenin gümüşü az ve ayarcı bir payı
 
 # --- Haftalık: yeni öldürme ---
 quest.bounty_weekly_fen_stalkers.title = Bataklık Sinsileri
+quest.bounty_weekly_fen_stalkers.flavor_where = Bataklık pusucuları {0} bölgesinde dolaşıp sürekli sığır kaçırıyor. Peşlerinden git.
 quest.bounty_weekly_feran_pack.title = Feran Sürüsü
 quest.bounty_weekly_feran_pack.flavor = Feran Sivridişleri sırtı ele geçirdi ve oradan geçen herkesin üstüne atlıyor. Onları avla.
 quest.bounty_weekly_yeti.title = Zirvelerin Yetisi
 quest.bounty_weekly_yeti.flavor = Yetiler beyaz zirvelerden indi ve geçitler artık güvenli değil. Onları kara geri sür.
 quest.bounty_weekly_trillodon.title = Trillodon
+quest.bounty_weekly_trillodon.flavor_where = Trillodonlar {0} bölgesini çiğniyor. Bu canavarları indir.
 quest.bounty_weekly_spirits.title = Huzursuz Ruhlar
 quest.bounty_weekly_spirits.flavor = Ruhlar yine elementsel çemberlerde toplandı ve ziyaretçiden hoşlanmıyorlar. Onları temizle.
 quest.bounty_weekly_voidspawn.title = Boşluk İstilası
@@ -207,6 +234,7 @@ quest.bounty_weekly_goblin_duke.flavor = Sönük Oyuklar'da Boşluğa Kapılmı�
 quest.bounty_weekly_shadow_knight.title = Düşmüş Şövalyeler
 quest.bounty_weekly_shadow_knight.flavor = İskelet şövalyeler eski zırhlarıyla, kalkanları havada, hâlâ harabelerde dolaşıyor. Yanına dostlarını ve ağır bir şey al.
 quest.bounty_weekly_broodmother.title = Kuluçka Anası
+quest.bounty_weekly_broodmother.flavor_where = {0} bölgesindeki her Scarak tek bir şişkin kraliçeden çıkıyor. Onu derin yuvada bul ve öldür.
 quest.bounty_weekly_gluttons.title = Obur Temizliği
 quest.bounty_weekly_gluttons.flavor = Goblin Oburlar kampın kış erzakını yedi bitirdi. İkinci tur için dönmeden onları seyrelt.
 
@@ -234,7 +262,7 @@ objective.text.bounty.trorks = {0} Trork yen
 objective.text.bounty.wolves = {0} Kurt yen
 objective.text.bounty.golems = {0} Golem yen
 objective.text.bounty.spirits = {0} Ruh yen
-objective.text.bounty.outlanders = {0} Outlander yen
+objective.text.bounty.outlanders = {0} Dış Diyarlı yen
 objective.text.bounty.whales = {0} Kambur Balina avla
 objective.text.bounty.sharks = {0} Çekiç Başlı Köpekbalığı avla
 objective.text.bounty.crops = {0} ekin topla
@@ -265,6 +293,7 @@ quest.bounty_daily_essence.flavor = Simyacıların şişelenmiş can özü tüke
 quest.bounty_quick_build.title = Hızlı İnşa
 quest.bounty_quick_build.flavor = Bir sonraki vardiyadan önce birkaç duvarın yükseltilmesi gerek. Yardım et.
 quest.bounty_quick_bones.title = Hızlı Kemikler
+quest.bounty_quick_bones.flavor_where = İskeletler {0} bölgesinde yerden çıkıp duruyor. Birkaçını devir.
 quest.bounty_quick_ore.title = Hızlı Kazı
 quest.bounty_quick_ore.flavor = Demirciler bakır istiyor, üstelik hemen istiyor. Bir damar işle.
 quest.bounty_quick_logs.title = Hızlı Kesim
@@ -274,6 +303,7 @@ quest.bounty_quick_catch.flavor = Tencereyi tamamlamaya yetecek kadar balık. Ol
 quest.bounty_quick_cull.title = Hızlı Temizlik
 quest.bounty_quick_cull.flavor = Yol kenarında yine bela var. Pusuda ne varsa temizle.
 quest.bounty_quick_rot.title = Hızlı Çürüme
+quest.bounty_quick_rot.flavor_where = Sendeleyen ölüler {0} bölgesinde yine kalabalık. Sonraki devriye gelmeden birkaçını indir.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Pazar Müdavimi
@@ -286,5 +316,8 @@ board.grade.seasonal = Sezonluk
 
 # --- Daily board: Hallow's Eve haunt contracts ---
 quest.bounty_haunt_ghouls.title = Gulyabani Sezonu
+quest.bounty_haunt_ghouls.flavor_where = Oyuk Gulyabaniler sadece kabaklar yanarken dışarı sürünür ve {0} bölgesinden çıkıyorlar. Mevsim dönmeden onları yeniden toprağa gönder.
 quest.bounty_haunt_skeletons.title = Kabak Kafalar
+quest.bounty_haunt_skeletons.flavor_where = İskeletler oyma kabak takmaya başladı ve {0}{1} bölgesinde çiftlik evlerine sırıtarak yürüyor. Kafalarını uçur, kemikleri yeniden aşağı gönder.
 quest.bounty_haunt_souls.title = Başıboş Ruhlar
+quest.bounty_haunt_souls.flavor_where = Kayıp ruhlar {0}{1} bölgesinde eve dönecek yol arayarak süzülüyor. Biri birini kasabaya kadar takip etmeden onları dinlendir.

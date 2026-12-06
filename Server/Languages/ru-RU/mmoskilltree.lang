@@ -7,22 +7,31 @@
 
 # --- Ежедневные: убийство ---
 quest.bounty_swat_bats.title = Прихлопнуть летучих мышей
+quest.bounty_swat_bats.flavor_where = Из-за летучих мышей в {0} шахтёры вздрагивают от каждой тени. Выгони их.
 quest.bounty_clear_spiders.title = Расчистить паутину
 quest.bounty_clear_spiders.flavor = Пауки затянули старые тропы. Прорубите путь, пока кто-нибудь не влетел в паутину лицом.
 quest.bounty_slay_zombies.title = Отбраковка зомби
+quest.bounty_slay_zombies.flavor_where = Беспокойные мертвецы бродят в {0}. Уложи их обратно.
 quest.bounty_cull_skeletons.title = Греметь костями
+quest.bounty_cull_skeletons.flavor_where = Скелеты выбираются из-под земли в {0}. Отправь их обратно по частям.
 quest.bounty_hunt_wolves.title = Охота на волков
 quest.bounty_hunt_wolves.flavor = Волки опять повадились к овцам. Выследите стаю.
 quest.bounty_goblin_cleanup.title = Зачистка гоблинов
+quest.bounty_goblin_cleanup.flavor_where = Гоблины снова грабят обозы с припасами. Вычисти их из {0}, и они дважды подумают.
 quest.bounty_cull_scaraks.title = Отбраковка скараков
+quest.bounty_cull_scaraks.flavor_where = Скараки лезут из земли в {0}. Перебей их, пока они не собрались вместе.
 quest.bounty_hunt_trork.title = Охота на торков
 quest.bounty_hunt_trork.flavor = Торки всё спускаются из своих лагерей в холмах и грабят дорогу. Поднимитесь и встретьте их.
 quest.bounty_bear_hunt.title = Охота на медведей
+quest.bounty_bear_hunt.flavor_where = Огромные медведи заняли {0}. Это дело только для твёрдой руки.
 quest.bounty_smash_ogres.title = Сокрушить обжор
 quest.bounty_smash_ogres.flavor = Плотники за неделю уже дважды отстраивали частокол. Свалите гоблинов-обжор, которые его ломают.
 quest.bounty_snapdragon_hunt.title = Охота на Snapdragon
+quest.bounty_snapdragon_hunt.flavor_where = Львиный зев безраздельно владеет {0}, и охотники к нему не суются. Добудь пару штук и берегись укуса.
 quest.bounty_burnt_skeletons.title = Пепел и кости
+quest.bounty_burnt_skeletons.flavor_where = Обугленные скелеты выходят из {0}, ещё дымясь. Упокой сожжённых мертвецов.
 quest.bounty_boar_hunt.title = Охота на кабана
+quest.bounty_boar_hunt.flavor_where = Дикие кабаны разгуливают по {0} и рвут клыками всех, кто подойдёт слишком близко. Проредить стадо нужно до жатвы.
 
 # --- Ежедневные: сбор ---
 quest.bounty_mine_stone.title = Работа в каменоломне
@@ -62,24 +71,31 @@ quest.bounty_weekly_slay_zombies.flavor = Целая неделя неупоко
 quest.bounty_weekly_hunt_trork.title = Военный отряд торков
 quest.bounty_weekly_hunt_trork.flavor = Целый военный отряд разбил лагерь. Истощайте его в течение недели.
 quest.bounty_weekly_goblin_purge.title = Чистка гоблинов
+quest.bounty_weekly_goblin_purge.flavor_where = Гоблины продолжают плодиться в {0}. Чтобы их проредить, нужна целая неделя.
 quest.bounty_weekly_mine_adamantite.title = Квота на адамантит
 quest.bounty_weekly_mine_adamantite.flavor = Недельный контракт для глубинных кузниц. Выполните квоту.
 quest.bounty_weekly_outlander.title = Награда за чужеземцев
 quest.bounty_weekly_outlander.flavor = Налётчики-чужеземцы грабят дальние фермы. Отбросьте их назад.
 quest.bounty_weekly_burnt_legion.title = Сожжённый легион
+quest.bounty_weekly_burnt_legion.flavor_where = Обугленные мертвецы маршируют из {0}. Рассей этот легион навсегда.
 quest.bounty_weekly_wraiths.title = Охота на призраков
 quest.bounty_weekly_wraiths.flavor = Призраков развелось слишком много. Упокойте столько, чтобы люди снова решались выходить в дорогу.
 quest.bounty_weekly_werewolves.title = Под полной луной
 quest.bounty_weekly_werewolves.flavor = Луна полна всю неделю, и стая беснуется. Выследите их.
 quest.bounty_weekly_golems.title = Сокрушитель големов
+quest.bounty_weekly_golems.flavor_where = Големы в {0} встали и ходят. Разбей их обратно в груды обломков.
 quest.bounty_weekly_train_swords.title = Мастерство меча
 quest.bounty_weekly_train_swords.flavor = Неделя упражнений с мечом, каждый день без пропусков. Бейте, пока рука не запомнит работу.
 quest.bounty_weekly_train_defense.title = Держать строй
 quest.bounty_weekly_train_defense.flavor = Проведите неделю, принимая удары и оставаясь на ногах. Захватите бинты.
 quest.bounty_weekly_sharks.title = Окровавленные воды
+quest.bounty_weekly_sharks.flavor_where = Рыбаки хотят избавиться от акул-молотов в {0}. Где они плавают, там не остаётся ничего, что стоит ловить.
 quest.bounty_weekly_leviathan.title = Охота на китов
+quest.bounty_weekly_leviathan.flavor_where = Кому-то выше по побережью нужен кит, а так далеко в море никто больше не выйдет. Найди горбатых китов в {0}.
 quest.bounty_weekly_sand_skeletons.title = Кости дюн
+quest.bounty_weekly_sand_skeletons.flavor_where = Занесённые песком скелеты выкарабкиваются из песка в {0}. Потрать неделю на то, чтобы очистить землю от погребённого войска.
 quest.bounty_weekly_frost_skeletons.title = Ледяное воинство
+quest.bounty_weekly_frost_skeletons.flavor_where = Замёрзшие скелеты идут маршем из {0}. Разбей их, пока они не добрались до долин.
 
 # --- Названия и описания витрины магазина (shop.<id>.title / .desc, разрешаются по соглашению) ---
 shop.general.title = Магазин токенов
@@ -113,14 +129,16 @@ shop.featured_boost_combat.title = Грань воина
 shop.featured_boost_combat.desc = Опыт навыка «Мечи» ненадолго идёт быстрее.
 shop.featured_boost_woodcutting.title = Неистовство лесоруба
 shop.featured_boost_woodcutting.desc = Опыт навыка «Рубка» ненадолго идёт быстрее.
-shop.xp_all_skills.title = Набор опыта всех навыков
-shop.xp_all_skills.desc = Немного опыта сразу во всех навыках.
+shop.xp_all_skills.title = Набор ламп практики
+shop.xp_all_skills.desc = Лампа практики, которая вливает опыт в выбранные вами навыки.
 shop.boost_essence_surge.title = Всплеск эссенции
 shop.boost_essence_surge.desc = Каждый навык ненадолго учится быстрее.
 shop.cache_iron_bars.title = Запас кузнеца
 shop.cache_iron_bars.desc = Железные слитки из запаса гильдии.
 shop.featured_cache_enchanter.title = Посылка зачарователя
 shop.featured_cache_enchanter.desc = Осколки фиолетовых и синих кристаллов, переложенные соломой.
+shop.convert_mastery_point.title = Вливание эссенции
+shop.convert_mastery_point.desc = Эссенции одной стихии, выбранные случайно.
 
 # --- Генерируемые пакеты опыта: по одной строке на размер, навык подставляется в {0} ---
 shop.xp_packet.lesser.title = {0}: урок
@@ -171,14 +189,21 @@ shop.featured_boost_excavation.desc = Опыт навыка «Раскопки»
 
 # --- Ежедневные: новое убийство ---
 quest.bounty_scorpion_sweep.title = Зачистка скорпионов
+quest.bounty_scorpion_sweep.flavor_where = Скорпионы свили гнёзда в {0}. Караванам нужно, чтобы их не стало, так что истреби весь рой.
 quest.bounty_cull_cactee.title = Ходячие кактеи
+quest.bounty_cull_cactee.flavor_where = Кактеи вытащили корни из земли и бродят по {0}. Срежь их, пока они не добрались до дороги.
 quest.bounty_toad_rumble.title = Жабья потасовка
+quest.bounty_toad_rumble.flavor_where = Жабы-носороги расталкивают всё вокруг в {0}. Свали больших.
 quest.bounty_hunt_crocodile.title = Охота на крокодилов
+quest.bounty_hunt_crocodile.flavor_where = Крокодилы охотятся в {0}, где люди переходят реку. Очисти берега, пока кто-нибудь не лишился ноги.
 quest.bounty_sabertooth_hunt.title = Охота на саблезубов
+quest.bounty_sabertooth_hunt.flavor_where = Прайд саблезубых занял {0}. Держись на расстоянии и бери лук.
 quest.bounty_raptor_cull.title = Отбраковка рапторов
+quest.bounty_raptor_cull.flavor_where = Пещерные рапторы охотятся стаями по {0}. Проредь их, чтобы шахтёры могли работать.
 quest.bounty_ghoul_purge.title = Чистка упырей
 quest.bounty_ghoul_purge.flavor = Упыри выгрызают старое кладбище изнутри. Покончите с пожирателями раз и навсегда.
 quest.bounty_emberwulf_hunt.title = Охота на угольных волков
+quest.bounty_emberwulf_hunt.flavor_where = Угольные волки носятся по {0} и поджигают всё подряд. Уложи их, пока не разошёлся огонь.
 
 # --- Ежедневные: новый сбор (добудь и сдай) ---
 quest.bounty_mine_silver.title = Поставка серебра
@@ -186,11 +211,13 @@ quest.bounty_mine_silver.flavor = Монетному двору не хвата�
 
 # --- Еженедельные: новое убийство ---
 quest.bounty_weekly_fen_stalkers.title = Болотные охотники
+quest.bounty_weekly_fen_stalkers.flavor_where = Болотные охотники рыщут по {0} и всё время утаскивают скот. Иди за ними.
 quest.bounty_weekly_feran_pack.title = Стая феранов
 quest.bounty_weekly_feran_pack.flavor = Остроклыкие фераны заняли хребет и бросаются на всякого, кто его переходит. Выследите их.
 quest.bounty_weekly_yeti.title = Йети вершин
 quest.bounty_weekly_yeti.flavor = Йети спустились с белых вершин, и перевалы больше не безопасны. Загоните их обратно в снега.
 quest.bounty_weekly_trillodon.title = Триллодон
+quest.bounty_weekly_trillodon.flavor_where = Трилодоны топчут {0}. Свали этих громил.
 quest.bounty_weekly_spirits.title = Неупокоенные духи
 quest.bounty_weekly_spirits.flavor = Духи снова собрались у стихийных кругов, а гостей они не любят. Разгоните их.
 quest.bounty_weekly_voidspawn.title = Вторжение из Пустоты
@@ -207,6 +234,7 @@ quest.bounty_weekly_goblin_duke.flavor = В Гаснущих Низинах бр
 quest.bounty_weekly_shadow_knight.title = Павшие рыцари
 quest.bounty_weekly_shadow_knight.flavor = Рыцари-скелеты всё ещё бродят по руинам в старых доспехах, подняв щиты. Возьмите друзей и что-нибудь потяжелее.
 quest.bounty_weekly_broodmother.title = Матка выводка
+quest.bounty_weekly_broodmother.flavor_where = Все скараки в {0} вылупились от одной раздутой матки. Найди её в глубоком гнезде и убей.
 quest.bounty_weekly_gluttons.title = Прореживание обжор
 quest.bounty_weekly_gluttons.flavor = Гоблины-обжоры подъели зимние запасы лагеря. Проредите их, пока они не вернулись за добавкой.
 
@@ -265,6 +293,7 @@ quest.bounty_daily_essence.flavor = Алхимикам не хватает бу�
 quest.bounty_quick_build.title = Быстрая стройка
 quest.bounty_quick_build.flavor = Нужно поднять несколько стен до следующей смены. Подсобите.
 quest.bounty_quick_bones.title = Быстрые кости
+quest.bounty_quick_bones.flavor_where = Скелеты всё лезут из земли в {0}. Свали нескольких.
 quest.bounty_quick_ore.title = Быстрая копка
 quest.bounty_quick_ore.flavor = Кузнецам нужна медь, и нужна прямо сейчас. Поработайте на жиле.
 quest.bounty_quick_logs.title = Быстрая рубка
@@ -274,6 +303,7 @@ quest.bounty_quick_catch.flavor = Ровно столько рыбы, чтобы
 quest.bounty_quick_cull.title = Быстрая зачистка
 quest.bounty_quick_cull.flavor = Снова неприятности у дороги. Уберите всё, что там притаилось.
 quest.bounty_quick_rot.title = Быстрая гниль
+quest.bounty_quick_rot.flavor_where = Бредущие мертвецы снова кишат в {0}. Уложи несколько, пока не пришёл следующий патруль.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Завсегдатай рынка
@@ -286,5 +316,8 @@ board.grade.seasonal = Сезонный
 
 # --- Ежедневная доска: контракты Кануна Всех Святых на нечисть ---
 quest.bounty_haunt_ghouls.title = Сезон упырей
+quest.bounty_haunt_ghouls.flavor_where = Полые упыри вылезают, только пока горят тыквы, и вылезают они в {0}. Загони их обратно в землю, пока не сменился сезон.
 quest.bounty_haunt_skeletons.title = Тыквенные головы
+quest.bounty_haunt_skeletons.flavor_where = Скелеты взяли моду носить резные тыквы и ходят по {0}{1}, скалясь на фермерские дома. Сбей им головы и отправь кости обратно под землю.
 quest.bounty_haunt_souls.title = Блуждающие души
+quest.bounty_haunt_souls.flavor_where = Заблудшие души бродят по {0}{1} в поисках дороги домой. Дай им покой, пока одна из них не пошла следом за кем-нибудь в город.

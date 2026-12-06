@@ -7,22 +7,31 @@
 
 # --- Täglich: Töten ---
 quest.bounty_swat_bats.title = Fledermäuse zerschlagen
+quest.bounty_swat_bats.flavor_where = Die Fledermäuse in {0} lassen die Bergleute vor jedem Schatten zusammenzucken. Räum sie aus.
 quest.bounty_clear_spiders.title = Netze beseitigen
 quest.bounty_clear_spiders.flavor = Spinnen haben die alten Pfade zugesponnen. Schaffe einen Durchgang, bevor jemand kopfüber in eines läuft.
 quest.bounty_slay_zombies.title = Zombie-Keulung
+quest.bounty_slay_zombies.flavor_where = Die ruhelosen Toten wandern durch {0}. Leg sie wieder nieder.
 quest.bounty_cull_skeletons.title = Knochen klappern lassen
+quest.bounty_cull_skeletons.flavor_where = In {0} kriechen Skelette aus dem Boden. Schick sie in Stücken zurück.
 quest.bounty_hunt_wolves.title = Wolfsjagd
 quest.bounty_hunt_wolves.flavor = Die Wölfe waren wieder bei den Schafen. Bring das Rudel zur Strecke.
 quest.bounty_goblin_cleanup.title = Goblin-Säuberung
+quest.bounty_goblin_cleanup.flavor_where = Goblins überfallen wieder die Versorgungskarren. Räum sie aus {0}, dann überlegen sie es sich zweimal.
 quest.bounty_cull_scaraks.title = Scarak-Keulung
+quest.bounty_cull_scaraks.flavor_where = In {0} quellen Scaraks hervor. Dezimiere sie, solange sie noch verstreut sind.
 quest.bounty_hunt_trork.title = Trork-Jagd
 quest.bounty_hunt_trork.flavor = Trorks kommen immer wieder aus ihren Lagern in den Hügeln herunter und überfallen die Straße. Geh hinauf und stell dich ihnen.
 quest.bounty_bear_hunt.title = Bärenjagd
+quest.bounty_bear_hunt.flavor_where = Große Bären haben {0} für sich beansprucht. Das ist nur etwas für eine ruhige Hand.
 quest.bounty_smash_ogres.title = Vielfraß zerschmettern
 quest.bounty_smash_ogres.flavor = Die Zimmerleute haben die Palisade diese Woche zweimal neu gebaut. Bring die Goblin-Vielfraße zu Fall, die sie umreißen.
 quest.bounty_snapdragon_hunt.title = Snapdragon-Jagd
+quest.bounty_snapdragon_hunt.flavor_where = Schnappdrachen haben {0} für sich allein, und die Jäger meiden sie. Erlege ein paar, und nimm dich vor dem Biss in Acht.
 quest.bounty_burnt_skeletons.title = Asche und Knochen
+quest.bounty_burnt_skeletons.flavor_where = Verkohlte Skelette wanken aus {0}, noch immer glimmend. Bring die verbrannten Toten wieder zur Ruhe.
 quest.bounty_boar_hunt.title = Wildschweinjagd
+quest.bounty_boar_hunt.flavor_where = Wildschweine sind in {0} los und spießen jeden auf, der zu nah kommt. Lichte die Rotte vor der Ernte.
 
 # --- Täglich: Sammeln ---
 quest.bounty_mine_stone.title = Steinbrucharbeit
@@ -62,24 +71,31 @@ quest.bounty_weekly_slay_zombies.flavor = Eine ganze Woche ruheloser Toter. Halt
 quest.bounty_weekly_hunt_trork.title = Trork-Kriegsbande
 quest.bounty_weekly_hunt_trork.flavor = Eine ganze Kriegsbande hat ihr Lager aufgeschlagen. Schmälere sie im Laufe der Woche.
 quest.bounty_weekly_goblin_purge.title = Goblin-Säuberung
+quest.bounty_weekly_goblin_purge.flavor_where = Die Goblins vermehren sich weiter in {0}. Sie zu lichten dauert die ganze Woche.
 quest.bounty_weekly_mine_adamantite.title = Adamantit-Quote
 quest.bounty_weekly_mine_adamantite.flavor = Ein wochenlanger Vertrag für die tiefen Schmieden. Erfülle die Quote.
 quest.bounty_weekly_outlander.title = Outlander-Kopfgeld
 quest.bounty_weekly_outlander.flavor = Outlander-Plünderer überfallen die abgelegenen Höfe. Treibe sie zurück.
 quest.bounty_weekly_burnt_legion.title = Die Verbrannte Legion
+quest.bounty_weekly_burnt_legion.flavor_where = Verkohlte Tote marschieren aus {0}. Zerstreu die Legion für immer.
 quest.bounty_weekly_wraiths.title = Schemen-Jagd
 quest.bounty_weekly_wraiths.flavor = Es treiben sich zu viele Schemen herum. Streck genug von ihnen nieder, damit die Leute wieder reisen.
 quest.bounty_weekly_werewolves.title = Unter dem Vollmond
 quest.bounty_weekly_werewolves.flavor = Der Mond ist die ganze Woche voll, und das Rudel läuft wild. Bring sie zur Strecke.
 quest.bounty_weekly_golems.title = Golem-Brecher
+quest.bounty_weekly_golems.flavor_where = Die Golems in {0} sind aufgestanden und laufen. Schlag sie wieder zu Geröll nieder.
 quest.bounty_weekly_train_swords.title = Schwertmeisterschaft
 quest.bounty_weekly_train_swords.flavor = Eine Woche Schwertdrill, jeden einzelnen Tag. Schlag zu, bis dein Arm die Arbeit kennt.
 quest.bounty_weekly_train_defense.title = Halte die Stellung
 quest.bounty_weekly_train_defense.flavor = Verbring die Woche damit, Treffer einzustecken und auf den Beinen zu bleiben. Nimm Verbände mit.
 quest.bounty_weekly_sharks.title = Blutige Gewässer
+quest.bounty_weekly_sharks.flavor_where = Die Fischer wollen die Hammerhaie aus {0} loswerden. Nichts Fangwürdiges bleibt dort, wo sie schwimmen.
 quest.bounty_weekly_leviathan.title = Waljagd
+quest.bounty_weekly_leviathan.flavor_where = Jemand weiter die Küste hoch will Wal, und sonst rudert keiner so weit hinaus. Finde die Buckelwale in {0}.
 quest.bounty_weekly_sand_skeletons.title = Knochen der Dünen
+quest.bounty_weekly_sand_skeletons.flavor_where = Sandgeschliffene Skelette kriechen in {0} aus dem Sand. Verbring die Woche damit, das begrabene Heer zu räumen.
 quest.bounty_weekly_frost_skeletons.title = Die gefrorene Heerschar
+quest.bounty_weekly_frost_skeletons.flavor_where = Gefrorene Skelette marschieren aus {0}. Brich sie auf, bevor sie die Täler erreichen.
 
 # --- Shop-Storefront-Namen + Beschreibungen (shop.<id>.title / .desc, per Konvention aufgelöst) ---
 shop.general.title = Token-Shop
@@ -113,14 +129,16 @@ shop.featured_boost_combat.title = Klinge des Kriegers
 shop.featured_boost_combat.desc = Für kurze Zeit gewinnst du schneller Schwerter-Erfahrung.
 shop.featured_boost_woodcutting.title = Holzfäller-Rausch
 shop.featured_boost_woodcutting.desc = Für kurze Zeit gewinnst du schneller Holzfällen-Erfahrung.
-shop.xp_all_skills.title = Allskill-XP-Paket
-shop.xp_all_skills.desc = Ein wenig Erfahrung in jeder Fähigkeit auf einmal.
+shop.xp_all_skills.title = Übungslampen-Bündel
+shop.xp_all_skills.desc = Eine Übungslampe, die Erfahrung in die Skills steckt, die du wählst.
 shop.boost_essence_surge.title = Essenz-Woge
 shop.boost_essence_surge.desc = Für kurze Zeit lernt jede Fähigkeit schneller.
 shop.cache_iron_bars.title = Schmiede-Reserve
 shop.cache_iron_bars.desc = Eisenbarren aus der Gildenreserve.
 shop.featured_cache_enchanter.title = Verzauberer-Paket
 shop.featured_cache_enchanter.desc = Lila und blaue Kristallsplitter, in Stroh verpackt.
+shop.convert_mastery_point.title = Essenz-Aufguss
+shop.convert_mastery_point.desc = Essenzen eines Elements, zufällig gezogen.
 
 # --- Generierte XP-Pakete: eine Zeile je Größe, die Fähigkeit füllt {0} ---
 shop.xp_packet.lesser.title = {0}: Lektion
@@ -171,14 +189,21 @@ shop.featured_boost_excavation.desc = Für kurze Zeit gewinnst du schneller Ausg
 
 # --- Täglich: neues Töten ---
 quest.bounty_scorpion_sweep.title = Skorpion-Säuberung
+quest.bounty_scorpion_sweep.flavor_where = Skorpione haben in {0} genistet. Die Karawanen wollen sie weg, also rotte den Schwarm aus.
 quest.bounty_cull_cactee.title = Wandelnde Kaktee
+quest.bounty_cull_cactee.flavor_where = Die Cactee haben ihre Wurzeln gezogen und streifen durch {0}. Mäh sie nieder, bevor sie die Straße erreichen.
 quest.bounty_toad_rumble.title = Krötenkrawall
+quest.bounty_toad_rumble.flavor_where = Nashornkröten rempeln in {0} alles um. Wirf die großen zu Boden.
 quest.bounty_hunt_crocodile.title = Krokodiljagd
+quest.bounty_hunt_crocodile.flavor_where = Krokodile jagen in {0}, wo die Leute die Furt queren. Räum die Ufer, bevor jemand ein Bein verliert.
 quest.bounty_sabertooth_hunt.title = Säbelzahnjagd
+quest.bounty_sabertooth_hunt.flavor_where = Ein Rudel Säbelzahntiger hat {0} eingenommen. Halt Abstand und nimm einen Bogen.
 quest.bounty_raptor_cull.title = Raptor-Dezimierung
+quest.bounty_raptor_cull.flavor_where = Höhlenraptoren jagen in Rudeln durch {0}. Lichte sie, damit die Bergleute arbeiten können.
 quest.bounty_ghoul_purge.title = Ghul-Säuberung
 quest.bounty_ghoul_purge.flavor = Ghule höhlen den alten Friedhof von unten aus. Leg die Fresser endgültig um.
 quest.bounty_emberwulf_hunt.title = Glutwolf-Jagd
+quest.bounty_emberwulf_hunt.flavor_where = Glutwölfe rennen durch {0} und setzen alles in Brand. Leg sie nieder, bevor sich das Feuer ausbreitet.
 
 # --- Täglich: neues Sammeln (abbauen und liefern) ---
 quest.bounty_mine_silver.title = Silberlieferung
@@ -186,11 +211,13 @@ quest.bounty_mine_silver.flavor = Der Münze fehlt Silber und der Prüfer will e
 
 # --- Wöchentlich: neues Töten ---
 quest.bounty_weekly_fen_stalkers.title = Pirscher des Moors
+quest.bounty_weekly_fen_stalkers.flavor_where = Moorpirscher streifen durch {0} und schleppen ständig Vieh fort. Geh ihnen nach.
 quest.bounty_weekly_feran_pack.title = Das Feran-Rudel
 quest.bounty_weekly_feran_pack.flavor = Feran-Scharfzähne haben den Grat besetzt und fallen über jeden her, der ihn überquert. Jag sie.
 quest.bounty_weekly_yeti.title = Yeti der Gipfel
 quest.bounty_weekly_yeti.flavor = Yetis sind von den weißen Gipfeln herabgestiegen und die Pässe sind nicht mehr sicher. Treib sie zurück in den Schnee.
 quest.bounty_weekly_trillodon.title = Der Trillodon
+quest.bounty_weekly_trillodon.flavor_where = Trillodons trampeln durch {0}. Bring die Brocken zu Fall.
 quest.bounty_weekly_spirits.title = Ruhelose Geister
 quest.bounty_weekly_spirits.flavor = An den Elementarkreisen haben sich wieder Geister gesammelt, und Besuch mögen sie nicht. Räum mit ihnen auf.
 quest.bounty_weekly_voidspawn.title = Leerenbrut-Einfall
@@ -207,6 +234,7 @@ quest.bounty_weekly_goblin_duke.flavor = Ein leerenbesessener Grizzly streift du
 quest.bounty_weekly_shadow_knight.title = Gefallene Ritter
 quest.bounty_weekly_shadow_knight.flavor = Skelettritter ziehen noch immer in ihrer alten Rüstung durch die Ruinen, die Schilde oben. Nimm Freunde mit, und etwas Schweres.
 quest.bounty_weekly_broodmother.title = Die Brutmutter
+quest.bounty_weekly_broodmother.flavor_where = Jeder Scarak in {0} schlüpft aus einer einzigen aufgedunsenen Königin. Finde sie im tiefen Nest und töte sie.
 quest.bounty_weekly_gluttons.title = Vielfraß-Ausdünnung
 quest.bounty_weekly_gluttons.flavor = Die Goblin-Vielfraße haben die Wintervorräte des Lagers aufgefressen. Dünn sie aus, bevor sie sich Nachschlag holen.
 
@@ -265,6 +293,7 @@ quest.bounty_daily_essence.flavor = Den Alchemisten fehlt es an abgefülltem Leb
 quest.bounty_quick_build.title = Schnellbau
 quest.bounty_quick_build.flavor = Vor der nächsten Schicht müssen ein paar Mauern hoch. Pack mit an.
 quest.bounty_quick_bones.title = Schnelle Knochen
+quest.bounty_quick_bones.flavor_where = In {0} kriechen immer wieder Skelette hoch. Schlag ein paar nieder.
 quest.bounty_quick_ore.title = Schnellgrabung
 quest.bounty_quick_ore.flavor = Die Schmiede wollen Kupfer, und zwar sofort. Bau eine Ader ab.
 quest.bounty_quick_logs.title = Schnellhieb
@@ -274,6 +303,7 @@ quest.bounty_quick_catch.flavor = Gerade genug Fisch, um den Topf voll zu kriege
 quest.bounty_quick_cull.title = Schnelljagd
 quest.bounty_quick_cull.flavor = Schon wieder Ärger an der Strasse. Räum aus, was dort lauert.
 quest.bounty_quick_rot.title = Schnelle Verwesung
+quest.bounty_quick_rot.flavor_where = Die schlurfenden Toten sind in {0} wieder dicht gesät. Leg ein paar um, bevor die nächste Patrouille durchkommt.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Stammkunde des Marktes
@@ -286,5 +316,8 @@ board.grade.seasonal = Saisonal
 
 # --- Tagestafel: Spukaufträge zu Halloween ---
 quest.bounty_haunt_ghouls.title = Ghulsaison
+quest.bounty_haunt_ghouls.flavor_where = Die Hollow-Ghule kriechen nur heraus, solange die Kürbisse leuchten, und sie kommen in {0} hoch. Steck sie wieder in die Erde, bevor die Jahreszeit wechselt.
 quest.bounty_haunt_skeletons.title = Kürbisköpfe
+quest.bounty_haunt_skeletons.flavor_where = Skelette tragen neuerdings geschnitzte Kürbisse und laufen durch {0}{1}, grinsend vor den Bauernhäusern. Schlag ihnen die Köpfe ab und schick die Knochen wieder hinab.
 quest.bounty_haunt_souls.title = Wandernde Seelen
+quest.bounty_haunt_souls.flavor_where = Verlorene Seelen treiben durch {0}{1} und suchen den Weg nach Hause. Gib ihnen Ruhe, bevor eine von ihnen jemandem in die Stadt folgt.

@@ -7,22 +7,31 @@
 
 # --- Diária: abater ---
 quest.bounty_swat_bats.title = Esmague os Morcegos
+quest.bounty_swat_bats.flavor_where = Os morcegos de {0} deixam os mineiros pulando a cada sombra. Acabe com eles.
 quest.bounty_clear_spiders.title = Limpe as Teias
 quest.bounty_clear_spiders.flavor = As aranhas fecharam os caminhos antigos com teias. Abra passagem antes que alguém ande de cara em uma.
 quest.bounty_slay_zombies.title = Abate de Zumbis
+quest.bounty_slay_zombies.flavor_where = Os mortos inquietos vagam por {0}. Mande-os de volta para baixo.
 quest.bounty_cull_skeletons.title = Sacuda os Ossos
+quest.bounty_cull_skeletons.flavor_where = Esqueletos saem da terra em {0}. Mande-os de volta em pedaços.
 quest.bounty_hunt_wolves.title = Caça aos Lobos
 quest.bounty_hunt_wolves.flavor = Os lobos atacaram as ovelhas de novo. Cace a matilha.
 quest.bounty_goblin_cleanup.title = Faxina de Goblins
+quest.bounty_goblin_cleanup.flavor_where = Os goblins estão atacando as carroças de suprimentos de novo. Limpe {0} deles e vão pensar duas vezes.
 quest.bounty_cull_scaraks.title = Abate de Scaraks
+quest.bounty_cull_scaraks.flavor_where = Scaraks estão fervilhando em {0}. Abata-os enquanto ainda estão espalhados.
 quest.bounty_hunt_trork.title = Caça aos Trorks
 quest.bounty_hunt_trork.flavor = Os Trorks não param de descer dos acampamentos nas colinas para saquear a estrada. Suba e vá ao encontro deles.
 quest.bounty_bear_hunt.title = Caça ao Urso
+quest.bounty_bear_hunt.flavor_where = Ursos enormes tomaram {0}. Este contrato é só para quem tem a mão firme.
 quest.bounty_smash_ogres.title = Esmague os Glutões
 quest.bounty_smash_ogres.flavor = Os carpinteiros já reconstruíram a paliçada duas vezes esta semana. Derrube os Goblins Glutões que andam batendo nela.
 quest.bounty_snapdragon_hunt.title = Caça ao Snapdragon
+quest.bounty_snapdragon_hunt.flavor_where = As Plantas Carnívoras têm {0} só para elas, e os caçadores não chegam perto. Derrube algumas, e cuidado com a mordida.
 quest.bounty_burnt_skeletons.title = Cinzas e Ossos
+quest.bounty_burnt_skeletons.flavor_where = Esqueletos carbonizados saem de {0}, ainda em brasa. Devolva o descanso aos mortos queimados.
 quest.bounty_boar_hunt.title = Caça ao Javali
+quest.bounty_boar_hunt.flavor_where = Javalis selvagens andam soltos em {0} e atacam quem chega perto demais. Reduza a vara antes da colheita.
 
 # --- Diária: coletar ---
 quest.bounty_mine_stone.title = Trabalho de Pedreira
@@ -62,24 +71,31 @@ quest.bounty_weekly_slay_zombies.flavor = Uma semana inteira de mortos inquietos
 quest.bounty_weekly_hunt_trork.title = Bando de Guerra Trork
 quest.bounty_weekly_hunt_trork.flavor = Um bando de guerra inteiro montou acampamento. Reduza-o ao longo da semana.
 quest.bounty_weekly_goblin_purge.title = Expurgo de Goblins
+quest.bounty_weekly_goblin_purge.flavor_where = Os goblins não param de se multiplicar em {0}. Reduzi-los leva a semana toda.
 quest.bounty_weekly_mine_adamantite.title = Cota de Adamantita
 quest.bounty_weekly_mine_adamantite.flavor = Um contrato semanal para as forjas profundas. Preencha a cota.
 quest.bounty_weekly_outlander.title = Recompensa por Outlanders
 quest.bounty_weekly_outlander.flavor = Saqueadores Outlanders andam atacando as fazendas afastadas. Empurre-os de volta.
 quest.bounty_weekly_burnt_legion.title = A Legião Queimada
+quest.bounty_weekly_burnt_legion.flavor_where = Mortos carbonizados marcham para fora de {0}. Dispersem a legião de vez.
 quest.bounty_weekly_wraiths.title = Caça às Assombrações
 quest.bounty_weekly_wraiths.flavor = Há assombrações demais por aí. Abata o bastante delas para o povo voltar a viajar.
 quest.bounty_weekly_werewolves.title = Sob a Lua Cheia
 quest.bounty_weekly_werewolves.flavor = A lua está cheia a semana toda e a matilha está correndo solta. Cace-os.
 quest.bounty_weekly_golems.title = Quebrador de Golems
+quest.bounty_weekly_golems.flavor_where = Os golens de {0} se levantaram e andam por aí. Derrube-os de volta a escombros.
 quest.bounty_weekly_train_swords.title = Maestria da Espada
 quest.bounty_weekly_train_swords.flavor = Uma semana de treino com espada, todos os dias. Bata nas coisas até o braço aprender o serviço.
 quest.bounty_weekly_train_defense.title = Segure a Linha
 quest.bounty_weekly_train_defense.flavor = Passe a semana levando porrada e se mantendo de pé. Leve ataduras.
 quest.bounty_weekly_sharks.title = Águas Ensanguentadas
+quest.bounty_weekly_sharks.flavor_where = Os pescadores querem os Tubarões-Martelo longe de {0}. Nada que valha a pena pescar fica onde eles nadam.
 quest.bounty_weekly_leviathan.title = Caça à Baleia
+quest.bounty_weekly_leviathan.flavor_where = Alguém no litoral quer carne de baleia, e ninguém mais rema tão longe. Encontre as Baleias-Jubarte em {0}.
 quest.bounty_weekly_sand_skeletons.title = Ossos das Dunas
+quest.bounty_weekly_sand_skeletons.flavor_where = Esqueletos cobertos de areia saem da areia em {0}. Passe a semana limpando a horda enterrada.
 quest.bounty_weekly_frost_skeletons.title = A Legião Congelada
+quest.bounty_weekly_frost_skeletons.flavor_where = Esqueletos congelados marcham para fora de {0}. Desfaça o bando antes que cheguem aos vales.
 
 # --- Nomes + descrições da loja (shop.<id>.title / .desc, resolvidos por convenção) ---
 shop.general.title = Loja de Fichas
@@ -113,14 +129,16 @@ shop.featured_boost_combat.title = Gume do Guerreiro
 shop.featured_boost_combat.desc = A experiência em Espadas vem mais rápido por pouco tempo.
 shop.featured_boost_woodcutting.title = Frenesi do Lenhador
 shop.featured_boost_woodcutting.desc = A experiência em Lenhador vem mais rápido por pouco tempo.
-shop.xp_all_skills.title = Pacote de XP de Todas as Habilidades
-shop.xp_all_skills.desc = Um pouco de experiência em todas as habilidades de uma vez.
+shop.xp_all_skills.title = Pacote de Lamparinas de Prática
+shop.xp_all_skills.desc = Uma Lamparina de Prática que dá experiência nas habilidades que você escolher.
 shop.boost_essence_surge.title = Onda de Essência
 shop.boost_essence_surge.desc = Todas as habilidades aprendem mais rápido por pouco tempo.
 shop.cache_iron_bars.title = Reserva do Ferreiro
 shop.cache_iron_bars.desc = Lingotes de ferro da reserva da guilda.
 shop.featured_cache_enchanter.title = Pacote do Encantador
 shop.featured_cache_enchanter.desc = Fragmentos de cristal roxo e azul, embalados em palha.
+shop.convert_mastery_point.title = Infusão de Essência
+shop.convert_mastery_point.desc = Essências de um elemento, escolhido ao acaso.
 
 # --- Pacotes de XP gerados: uma linha por tamanho, a habilidade preenche {0} ---
 shop.xp_packet.lesser.title = {0}: Lição
@@ -171,14 +189,21 @@ shop.featured_boost_excavation.desc = A experiência em Escavação vem mais rá
 
 # --- Diária: novo abate ---
 quest.bounty_scorpion_sweep.title = Varredura de Escorpiões
+quest.bounty_scorpion_sweep.flavor_where = Escorpiões fizeram ninho em {0}. As caravanas querem todos fora, então acabe com o enxame.
 quest.bounty_cull_cactee.title = Cactee Andantes
+quest.bounty_cull_cactee.flavor_where = Os Cactitos arrancaram as raízes e começaram a vagar por {0}. Derrube-os antes que cheguem à estrada.
 quest.bounty_toad_rumble.title = Pancadaria de Sapos
+quest.bounty_toad_rumble.flavor_where = Sapos-Rinoceronte empurram tudo em {0}. Derrube os grandes.
 quest.bounty_hunt_crocodile.title = Caça ao Crocodilo
+quest.bounty_hunt_crocodile.flavor_where = Crocodilos caçam em {0}, onde o povo atravessa. Limpe as margens antes que alguém perca uma perna.
 quest.bounty_sabertooth_hunt.title = Caça ao Dentes-de-Sabre
+quest.bounty_sabertooth_hunt.flavor_where = Um bando de Tigres-Dente-de-Sabre tomou {0}. Mantenha distância e use um arco.
 quest.bounty_raptor_cull.title = Abate de Raptores
+quest.bounty_raptor_cull.flavor_where = Raptores das Cavernas caçam em bandos por {0}. Reduza-os para os mineiros poderem trabalhar.
 quest.bounty_ghoul_purge.title = Expurgo de Carniçais
 quest.bounty_ghoul_purge.flavor = Os carniçais esvaziam o velho cemitério por baixo. Acabe com os comedores de uma vez.
 quest.bounty_emberwulf_hunt.title = Caça ao Lobo de Brasa
+quest.bounty_emberwulf_hunt.flavor_where = Lobos de Brasa correm por {0} e põem fogo em tudo. Derrube-os antes que o fogo se espalhe.
 
 # --- Diária: nova coleta (minerar e entregar) ---
 quest.bounty_mine_silver.title = Consignação de Prata
@@ -186,11 +211,13 @@ quest.bounty_mine_silver.flavor = A casa da moeda está sem prata e o ensaiador 
 
 # --- Semanal: novo abate ---
 quest.bounty_weekly_fen_stalkers.title = Espreitadores do Pântano
+quest.bounty_weekly_fen_stalkers.flavor_where = Perseguidores do Pântano rondam {0} e não param de arrastar o gado. Vá atrás deles.
 quest.bounty_weekly_feran_pack.title = A Matilha Feran
 quest.bounty_weekly_feran_pack.flavor = Feran Dentes-Afiados tomaram a crista e atacam quem tenta atravessá-la. Cace-os.
 quest.bounty_weekly_yeti.title = Yeti dos Picos
 quest.bounty_weekly_yeti.flavor = Os yetis desceram dos picos brancos e os desfiladeiros já não são seguros. Faça-os voltar para a neve.
 quest.bounty_weekly_trillodon.title = O Trillodon
+quest.bounty_weekly_trillodon.flavor_where = Trilodontes estão pisoteando {0}. Derrube os brutamontes.
 quest.bounty_weekly_spirits.title = Espíritos Inquietos
 quest.bounty_weekly_spirits.flavor = Os espíritos se juntaram de novo nos círculos elementais, e não gostam de visitas. Expulse-os.
 quest.bounty_weekly_voidspawn.title = Incursão do Vazio
@@ -207,6 +234,7 @@ quest.bounty_weekly_goblin_duke.flavor = Um Urso Apossado do Vazio anda solto na
 quest.bounty_weekly_shadow_knight.title = Cavaleiros Caídos
 quest.bounty_weekly_shadow_knight.flavor = Cavaleiros esqueletos ainda percorrem as ruínas na armadura antiga, de escudo erguido. Leve amigos, e algo pesado.
 quest.bounty_weekly_broodmother.title = A Rainha-Mãe
+quest.bounty_weekly_broodmother.flavor_where = Todo Scarak de {0} nasce de uma única rainha inchada. Encontre-a no ninho profundo e mate-a.
 quest.bounty_weekly_gluttons.title = Poda de Glutões
 quest.bounty_weekly_gluttons.flavor = Os Goblins Glutões devoraram os estoques de inverno do acampamento. Reduza o bando antes que voltem para repetir.
 
@@ -266,6 +294,7 @@ quest.bounty_daily_essence.flavor = Os alquimistas estão com pouca vida engarra
 quest.bounty_quick_build.title = Construção Rápida
 quest.bounty_quick_build.flavor = Algumas paredes precisam ser erguidas antes do próximo turno. Dê uma mão.
 quest.bounty_quick_bones.title = Ossos Rápidos
+quest.bounty_quick_bones.flavor_where = Esqueletos continuam saindo da terra em {0}. Derrube alguns.
 quest.bounty_quick_ore.title = Escavação Rápida
 quest.bounty_quick_ore.flavor = Os ferreiros querem cobre, e querem agora. Trabalhe um veio.
 quest.bounty_quick_logs.title = Corte Rápido
@@ -275,6 +304,7 @@ quest.bounty_quick_catch.flavor = Peixe só o suficiente para completar a panela
 quest.bounty_quick_cull.title = Abate Rápido
 quest.bounty_quick_cull.flavor = Encrenca perto da estrada de novo. Limpe o que estiver à espreita.
 quest.bounty_quick_rot.title = Putrefação Rápida
+quest.bounty_quick_rot.flavor_where = Os mortos cambaleantes estão por toda parte em {0} de novo. Derrube alguns antes que a próxima patrulha passe.
 
 # --- Daily board: SPEND_CURRENCY showcase ---
 quest.bounty_market_patron.title = Cliente do Mercado
@@ -287,5 +317,8 @@ board.grade.seasonal = Sazonal
 
 # --- Quadro Diário: contratos de assombração da Noite das Bruxas ---
 quest.bounty_haunt_ghouls.title = Temporada de Carniçais
+quest.bounty_haunt_ghouls.flavor_where = Os Carniçais Ocos só rastejam para fora enquanto as abóboras estão acesas, e eles surgem em {0}. Enterre-os de volta antes que a estação vire.
 quest.bounty_haunt_skeletons.title = Cabeças de Abóbora
+quest.bounty_haunt_skeletons.flavor_where = Esqueletos passaram a usar abóboras esculpidas, e andam por {0}{1}, sorrindo para as fazendas. Arranque as cabeças e mande os ossos de volta para baixo.
 quest.bounty_haunt_souls.title = Almas Errantes
+quest.bounty_haunt_souls.flavor_where = Almas perdidas vagam por {0}{1}, procurando o caminho de casa. Dê a elas o descanso antes que uma siga alguém até a cidade.
