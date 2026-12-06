@@ -2,7 +2,7 @@
 
 Adds bounty boards to [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mmo-skill-tree): daily and weekly contracts to hunt, mine and gather for Bounty Tokens, Practice Lamps and XP.
 
-A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's CommonLib 3.0.0 or newer, on a Hytale Update 7 server. An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
+A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's CommonLib 3.0.0 or newer, on a Hytale Update 8 (0.8.x) server. It won't load on Update 7. An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5NFdZsUxHZ) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/ziggfreed) [![Documentation](https://img.shields.io/badge/Docs-Read%20More-0ea5e9?style=for-the-badge)](https://mmo-skill-tree-docs.ziggfreed.com)
 
