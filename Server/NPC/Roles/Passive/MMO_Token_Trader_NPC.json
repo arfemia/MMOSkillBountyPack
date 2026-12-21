@@ -2,7 +2,7 @@
   "$Comment": [
     "The \"Token Trader\": a stationary, invulnerable shopkeeper who waves as you approach and opens a storefront when you press F.",
     "",
-    "This role supplies the look, the nameplate and the press-F prompt, and nothing else. WHICH screen opens is decided by the placement that stands this character up, so one role can serve any number of placements pointing at different boards or shops.",
+    "This role supplies the look, the nameplate, the press-F prompt and the screen a copy nothing placed opens (an owner's /npc spawn MMO_Token_Trader_NPC): the Open on its ZigPlacementInteract action, the default storefront. A placement that stands this character up opens what its own Interact says, so one role can serve any number of placements pointing at different boards or shops.",
     "",
     "Nobody stands here until you place them. Author a placement of your own at Server/ZiggfreedCommon/NpcPlacements/<YourId>.json:",
     "",
@@ -108,7 +108,7 @@
             "Sensor": { "Type": "Not", "Sensor": { "Type": "State", "State": "$Interaction" } },
             "Actions": [
               { "Type": "LockOnInteractionTarget" },
-              { "Type": "ZigPlacementInteract" },
+              { "Type": "ZigPlacementInteract", "Open": "Mmo_Shop" },
               { "Type": "State", "State": "$Interaction" }
             ]
           }

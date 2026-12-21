@@ -319,9 +319,9 @@ A chain for a new board is a copy with the board id and the amounts changed.
 
 ### Broker NPCs (press F to open a page)
 
-`Server/NPC/Roles/Passive/*.json` are native Hytale NPC roles. Each is a stationary `Generic` role modeled on the vanilla `Kweebec_Merchant`, whose `InteractionInstruction` runs `{"Type": "ZigPlacementInteract"}` when a player presses F. **A role decides the look, the nameplate and the press-F prompt, and nothing else.** `ZigPlacementInteract` reads the placement the NPC was spawned from and opens whatever that placement says, so one role can stand in as many spots as you like, each opening a different board or storefront.
+`Server/NPC/Roles/Passive/*.json` are native Hytale NPC roles. Each is a stationary `Generic` role modeled on the vanilla `Kweebec_Merchant`, whose `InteractionInstruction` runs `ZigPlacementInteract` when a player presses F. A role decides the look, the nameplate, the press-F prompt and the page its broker opens when no placement stood it up: the `Open` on its `ZigPlacementInteract` (`MMO_Bounty_Daily` opens the Daily board). A placement opens whatever its own `Interact` says instead, so one role can stand in as many spots as you like, each opening a different board or storefront.
 
-**This pack ships no placements, so none of these characters stands anywhere until a server owner places one.** Where a broker belongs is a property of your world. A placement is a file of your own at `Server/ZiggfreedCommon/NpcPlacements/<YourId>.json`:
+**This pack ships no placements, so none of these characters stands anywhere until a server owner puts one down.** The quick way is `/npc spawn MMO_Bounty_Daily` where you stand, and that broker opens the page its role names. A placement does more: it keeps the broker loaded, puts it back if something removes it, and opens any page you choose. It is a file of your own at `Server/ZiggfreedCommon/NpcPlacements/<YourId>.json`:
 
 ```json
 { "Name": "My_Daily_Broker", "Enabled": true,
@@ -334,7 +334,7 @@ A chain for a new board is a copy with the board id and the amounts changed.
 
 `Interact.Open` takes `{"Type": "Mmo_Board", "Board": "<id>"}` for a board and `{"Type": "Mmo_Shop", "Shop": "<id>"}` for a storefront (a bare `"Mmo_Shop"` opens the default one). Each role file's `$Comment` has this recipe with its own id filled in. `/mmonpc list` shows what stands in each world and what each one opens, and `/mmonpc enable|disable <id>` switches one without editing files. Server owners can override placements in `mods/ziggfreedcommon/npc-placements.json`.
 
-To add a broker for a new board `<x>`, copy `MMO_Bounty_Daily.json` to `MMO_Bounty_<X>.json`, change the name key and the `Board` in the `$Comment` example, and add the name to `npcs.lang`. `Appearance` reuses a built-in model id, so no model files ship.
+To add a broker for a new board `<x>`, copy `MMO_Bounty_Daily.json` to `MMO_Bounty_<X>.json`, change the name key, the `Board` on its `ZigPlacementInteract` and the one in the `$Comment` example, and add the name to `npcs.lang`. `Appearance` reuses a built-in model id, so no model files ship.
 
 ## Requires
 
