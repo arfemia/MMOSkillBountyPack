@@ -4,6 +4,8 @@ Adds bounty boards to [MMO Skill Tree](https://www.curseforge.com/hytale/mods/mm
 
 A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's CommonLib 3.0.0 or newer, on a Hytale Update 8 (0.8.x) server. It won't load on Update 7. An older copy of the pack is left out of a 2.0 server, and the log says which version to install.
 
+To install it, drop the pack's zip into your server's `Mods/` folder beside MMO Skill Tree and restart. If you play singleplayer in a world you already have, switch the pack on in that world's Mods tab too, since Hytale leaves a newly added mod off there; a dedicated server switches it on itself.
+
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/5NFdZsUxHZ) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/ziggfreed) [![Documentation](https://img.shields.io/badge/Docs-Read%20More-0ea5e9?style=for-the-badge)](https://mmo-skill-tree-docs.ziggfreed.com)
 
 ---
@@ -26,7 +28,7 @@ A free content pack. It needs MMO Skill Tree 2.0.0 or newer and Ziggfreed's Comm
 
 ## How it works
 
-1. Find the Adventurer's Guide. He stands beside your world's spawn point and in the Adventurers' Hall in the Temple Hub. [TO CONFIRM] Press F, open the menu and pick a board. It opens on the quest page, with the board's wallets at the top and a countdown to its next contracts.
+1. Find the Adventurer's Guide. He stands beside your world's spawn point and in the Adventurers' Hall in the Temple Hub. Press F, open the menu and pick a board. It opens on the quest page, with the board's wallets at the top and a countdown to its next contracts.
 2. Take the contracts you want. One you can't take yet still shows, locked, with what it still needs.
 3. Do the work anywhere in the world.
 4. Go back to the board and press Collect. Your reward waits there, so a full inventory or a new rotation never costs you one.
